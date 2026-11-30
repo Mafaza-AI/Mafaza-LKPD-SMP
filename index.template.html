@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="theme-color" content="#1b3a85">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Generator Prompt LKPD SMP</title>
+<meta name="description" content="Generator Prompt LKPD Tingkat SMP">
+<link rel="icon" type="image/png" sizes="512x512" href="Mafaza_GP.png?v=2">
+<link rel="apple-touch-icon" href="Mafaza_GP.png?v=2">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mafaza GP">
+<meta property="og:locale" content="id_ID">
+<meta property="og:title" content="Mafaza GP - Generator Prompt LKPD SMP">
+<meta property="og:description" content="Generator Prompt LKPD Tingkat SMP">
+<meta property="og:url" content="__SITE_URL__">
+<meta property="og:image" content="__SITE_URL__Mafaza_GP.png?v=2">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<meta property="og:image:alt" content="Logo Mafaza GP Generator Prompt">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Mafaza GP - Generator Prompt LKPD SMP">
+<meta name="twitter:description" content="Generator Prompt LKPD Tingkat SMP">
+<meta name="twitter:image" content="__SITE_URL__Mafaza_GP.png?v=2">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Nunito:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c101e;--card:#121a2e;--ink:#e6ebf5;--mute:#8b97b3;--line:#242c42;--blue:#6ea8f0;--red:#1b3a85;--yellow:#1b3a85;--rb:#34539f;--btn2:#3573c9;--green:#6fcf8c;--out:#0a1022;--pre:#070c16;color-scheme:dark;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c101e;--card:#121a2e;--ink:#e6ebf5;--mute:#8b97b3;--line:#242c42;--blue:#6ea8f0;--red:#1b3a85;--yellow:#1b3a85;--rb:#34539f;--btn2:#3573c9;--green:#6fcf8c;--out:#0a1022;--pre:#070c16;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0c101e;--card:#121a2e;--ink:#e6ebf5;--mute:#8b97b3;--line:#242c42;--blue:#6ea8f0;--red:#1b3a85;--yellow:#1b3a85;--rb:#34539f;--btn2:#3573c9;--green:#6fcf8c;--out:#0a1022;--pre:#070c16;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 Nunito,system-ui,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:20px 16px 100px}
+h1{font:600 28px/1.15 Fredoka,system-ui,sans-serif;margin:8px 0 4px;color:#fff}
+.sub{color:var(--mute);margin:0 0 20px}
+fieldset{background:var(--card);border:2px solid var(--line);border-radius:18px;margin:0 0 14px;padding:14px 16px 16px}
+legend{font:600 17px Fredoka,system-ui,sans-serif;padding:2px 12px;background:var(--yellow);color:#fff;border-radius:999px;border:1px solid var(--rb)}
+label{display:flex;gap:8px;align-items:flex-start;padding:5px 0;cursor:pointer}
+input[type=checkbox],input[type=radio]{margin-top:5px;accent-color:var(--blue);width:18px;height:18px;flex:none}
+input[type=text],input[type=number],input[type=search],select{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:9px 12px;margin-top:6px}
+input:focus,select:focus,button:focus-visible,textarea:focus{outline:3px solid var(--blue);outline-offset:1px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:0 16px}
+.hint{color:var(--mute);font-size:14px;margin:4px 0 0}
+.sel{display:none;margin-top:8px;padding-left:2px}.sel.on{display:block}
+#blk.on{display:flex;flex-wrap:wrap;gap:8px 10px}#blk .hint{flex-basis:100%;margin:0}#blk label{font-size:14px;line-height:1.3;background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:8px 12px;align-items:center}#blk label input{margin-top:0}#blk label:has(input:checked){border-color:var(--blue)}
+.pg{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:12px;margin:12px 0}.pg h3{font:600 17px Fredoka,system-ui,sans-serif;margin:0 0 8px;color:var(--blue)}.pg textarea{min-height:190px}.pg button{margin-top:8px;padding:8px 18px;font-size:15px}
+.oth{display:flex;gap:10px;align-items:center;margin-top:8px}.oth label{white-space:nowrap;padding:0}.oth input[type=text]{margin-top:0;flex:1}
+.hd{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:14px;row-gap:2px;align-items:center;margin:6px 0 14px}.hd>div{display:contents}.hd img{grid-row:1/3;width:72px;height:72px;object-fit:contain}.hd h1{margin:0;grid-column:2;color:#fff;white-space:nowrap;align-self:end}.hd .sub{margin:0;grid-column:2;align-self:start}
+@media (max-width:600px){.hd{column-gap:10px;row-gap:8px}.hd img{grid-row:1;width:clamp(44px,13vw,60px);height:auto}.hd h1{grid-row:1;font-size:clamp(14px,4.9vw,26px);overflow:hidden;text-overflow:ellipsis;align-self:center}.hd .sub{grid-column:1/-1;font-size:14px}}
+label.f{display:flex;flex-direction:column;gap:2px;font-weight:600;cursor:default;padding:4px 0;margin-top:6px}label.f input,label.f select{font-weight:400}
+.sh{font:600 16px Fredoka,system-ui,sans-serif;color:var(--blue);margin:18px 0 4px;padding-top:14px;border-top:2px dashed var(--line)}legend+.sh{border:0;margin-top:0;padding-top:0}
+.pv{display:flex;gap:16px;align-items:center;border:2px dashed var(--line);border-radius:14px;padding:14px;margin-top:12px;background:var(--bg)}#pvb{border:2px solid #2bc4c9;background:#f4f7fb;border-radius:4px;flex:none}
+.oh{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}.oh h2{margin:0 0 8px}.cnt{text-align:right;background:var(--yellow);color:#fff;border-radius:14px;padding:4px 14px;font:600 20px/1.1 Fredoka,system-ui,sans-serif}.cnt small{display:block;font:600 11px Nunito,system-ui,sans-serif}
+.out{background:var(--out);border:2px dashed var(--blue);border-radius:18px;padding:14px;margin-top:18px}
+.out h2{font:600 20px Fredoka,system-ui,sans-serif;margin:0 0 8px}
+textarea{width:100%;min-height:340px;font:13px/1.5 ui-monospace,Menlo,Consolas,monospace;color:var(--ink);background:var(--pre);border:2px solid var(--line);border-radius:12px;padding:12px;resize:vertical}
+.bar{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px;align-items:center}
+button{font:600 15px/1.2 Nunito,system-ui,sans-serif;border:1px solid var(--rb);border-radius:10px;padding:10px 20px;cursor:pointer;background:var(--red);color:#fff;transition:filter .15s}button:hover{filter:brightness(1.15)}
+button.alt{background:var(--card);color:var(--ink);border:1px solid var(--line)}button.alt:hover{filter:none;border-color:var(--blue)}
+#st{color:var(--green);font-weight:600}
+.pg button+button{margin-left:8px}.ag{grid-column:1/-1;font:600 15px Fredoka,system-ui,sans-serif;color:var(--blue);margin-top:8px}.ag:first-child{margin-top:0}
+#gko{overflow-x:auto;margin-top:10px}#gko svg{max-width:100%;height:auto;display:block;margin:0 auto;border:2px solid var(--line);border-radius:8px}#gko .kj{display:none}#gko.k .kj{display:inline}
+.yt{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:max(14px,env(safe-area-inset-bottom,0px));z-index:1000;font-family:Nunito,system-ui,sans-serif}
+.yt button{font:inherit;padding:0;margin:0;border:0;border-radius:0;background:none;color:inherit;transition:none;-webkit-tap-highlight-color:transparent}.yt button:hover{filter:none}
+.yt .yt-sticker{display:block;width:54px;height:54px;background:none;border:0;box-shadow:none;cursor:pointer;transition:transform .15s}
+.yt .yt-sticker:hover{transform:scale(1.1)}.yt .yt-sticker:focus{outline:none}.yt .yt-sticker:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:12px}
+.yt .yt-sticker svg{width:100%;height:100%;display:block}
+.yt-panel{width:min(340px,calc(100vw - 28px));background:var(--card);border:1px solid #2a3550;border-radius:12px;overflow:hidden;box-shadow:0 10px 32px rgba(0,0,0,.6)}
+.yt-panel.max{width:min(720px,calc(100vw - 28px))}.yt-panel.mini{width:min(240px,calc(100vw - 28px))}
+.yt-panel[hidden],.yt .yt-sticker[hidden]{display:none}
+.yt-bar{display:flex;align-items:center;gap:8px;padding:8px 10px 8px 14px;border-bottom:1px solid #2a3550;color:#fff}
+.yt-bar .yt-t{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font:600 15px Fredoka,Nunito,system-ui,sans-serif}
+.yt .yt-b{display:grid;place-items:center;width:32px;height:26px;border:1px solid #2f3b5c;border-radius:7px;background:#16203a;cursor:pointer;color:#fff}
+.yt .yt-b:hover{background:#1f2c50}.yt .yt-b:focus-visible{outline:2px solid var(--blue);outline-offset:1px}.yt .yt-b svg{width:14px;height:14px;display:block}
+.yt-body{aspect-ratio:16/9;background:#000;display:flex;align-items:center;justify-content:center}.yt-body iframe{width:100%;height:100%;border:0;display:block}
+.yt-body.msg{background:var(--card)}.yt-msg{margin:0;padding:18px 24px;text-align:center;color:#a9b6d3;font-size:14px;line-height:1.65}
+.yt-panel.mini .yt-body{display:none}.yt-panel.mini .yt-bar{border-bottom:0}
+@media print{.yt{display:none}}
+#cpm{position:fixed;inset:0;z-index:1200;background:rgba(5,8,16,.78);display:grid;place-items:center;padding:16px}#cpm[hidden]{display:none}
+.cpb{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;width:min(560px,100%)}.cpb p{margin:0 0 10px;color:var(--mute);font-size:14px}.cpb textarea{min-height:200px}.cpb button{margin-top:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hd"><img src="Mafaza_GP.png" alt="Logo Mafaza GP" width="72" height="72"><div><h1>Generator Prompt LKPD SMP</h1><p class="sub">Isi pilihan di bawah. Hasilnya satu prompt per halaman, langsung membuat gambar LKPD untuk kelas 7, 8, dan 9 SMP. Salin satu per satu ke AI gambar.</p></div></header>
+
+<fieldset><legend>Paket Siap Pakai</legend><input type="search" id="prq" placeholder="Cari paket, mis. kelas 8, aljabar, IPA, praktikum, Kartini..." aria-label="Cari paket siap pakai"><select id="pre" aria-label="Paket siap pakai" style="margin-top:8px"></select><p class="hint" id="prh"></p><p class="hint">Paket mengikuti Kurikulum Merdeka Fase D (kelas 7, 8, 9). Paket bertanda Pembelajaran Mendalam disusun dengan alur memahami, mengaplikasi, lalu merefleksi. Pilih satu paket untuk mengisi kelas, mata pelajaran, topik, dan aktivitas sekaligus, lalu ubah sesuai kebutuhan.</p></fieldset>
+
+<fieldset><legend>Tema</legend>
+<label class="f">Mata Pelajaran (Kurikulum Merdeka, Fase D)<select id="mp"></select></label>
+<label class="f" id="tpl" style="display:none">Topik<select id="tp"></select><span class="hint" id="tph" style="font-weight:400"></span></label>
+<label class="f" id="tml">Ide Tema Umum (menyesuaikan kelas)<select id="tm"></select><span class="hint" id="tmh" style="font-weight:400"></span></label>
+<div class="sel" id="tb"><input type="text" id="tema" placeholder="Contoh: Pahlawan Nasional – Ki Hajar Dewantara" aria-label="Tema ide sendiri"></div>
+<p class="hint">Untuk tokoh nyata, pakai fakta umum yang akurat dan periksa kembali hasilnya sebelum dicetak.</p>
+<label class="f">Kelas &amp; Usia<select id="usia"></select></label>
+</fieldset>
+
+<fieldset><legend>Jenis Aktivitas</legend>
+<div class="grid" id="akt"></div>
+<p class="hint" id="gkn"></p>
+<div class="oth"><label><input type="checkbox" id="akl"> Lainnya:</label><input type="text" id="akx" placeholder="Ketik jenis aktivitas lain..." aria-label="Aktivitas lainnya"></div>
+</fieldset>
+
+<fieldset><legend>Pengaturan Halaman</legend>
+<h3 class="sh">Gaya Visual</h3>
+<select id="gv" aria-label="Gaya visual"></select><p class="hint">Gaya menyesuaikan kelas dan mata pelajaran. Tanda ★ = disarankan untuk pilihan Anda; kelas 7 lebih santai (kartun, komik), kelas 9 lebih akademis (infografis, semi-realistis).</p>
+<h3 class="sh">Gaya Halaman</h3>
+<select id="gy" aria-label="Gaya halaman"><option value="p">Polos: hitam-putih, garis tebal, hemat tinta</option><option value="b" selected>Berhias: border berwarna rapi, ilustrasi full color</option></select>
+<div class="sel on" id="blk">
+<p class="hint">Blok yang dipakai di halaman Profil Tokoh:</p>
+<label><input type="checkbox" class="bl" value="Linimasa (4-6 peristiwa penting bertanggal)" checked> Linimasa</label>
+<label><input type="checkbox" class="bl" value="Fakta Penting (4-5 kotak info beraksen warna)" checked> Fakta Penting</label>
+<label><input type="checkbox" class="bl" value="Kontribusi dan Keteladanan (3-5 kartu bergambar + 1-2 kalimat)" checked> Kontribusi dan Keteladanan</label>
+<label><input type="checkbox" class="bl" value="Ringkasan Kisah (5-6 kalimat sesuai usia + ilustrasi)" checked> Ringkasan Kisah</label>
+<label><input type="checkbox" class="bl" value="Pertanyaan Refleksi (2-3 pertanyaan pemantik + garis jawab)" checked> Pertanyaan Refleksi</label>
+</div>
+<h3 class="sh">Kolom Identitas</h3>
+<select id="idn" aria-label="Kolom identitas"><option value="Tanpa kolom">Tanpa kolom</option><option value="Nama">Nama</option><option value="Nama &amp; Kelas">Nama &amp; Kelas</option><option value="Nama, Kelas &amp; Tanggal" selected>Nama, Kelas &amp; Tanggal</option></select>
+<h3 class="sh">Branding</h3>
+<select id="br" aria-label="Branding"><option value="n" selected>Tidak</option><option value="y">Ya</option></select>
+<div class="sel" id="brb"><input type="text" id="brt" placeholder="Teks branding, mis. “SMP Negeri 1 – Bu Sari”"></div>
+<h3 class="sh">Bundling</h3>
+<select id="bd" aria-label="Bundling"><option value="n" selected>Tidak: jumlah halaman = jumlah aktivitas</option><option value="y">Ya: paket sampul + halaman isi</option></select>
+<div class="sel" id="bdb">
+<label class="f">Jumlah halaman isi<input type="number" id="jml" min="1" max="30" value="5"></label>
+<label><input type="checkbox" id="kunci"> Sertakan kunci jawaban untuk guru/orang tua</label>
+</div>
+</fieldset>
+
+<fieldset><legend>Pengaturan Cetak</legend>
+<label class="f">Posisi halaman<select id="or"><option value="p">Potret (Vertikal)</option><option value="l">Lanskap (Horizontal)</option></select></label>
+<label class="f">Ukuran kertas<select id="kz"><option value="A4">A4 (21,0 × 29,7 cm)</option><option value="F4">F4 (21,5 × 33,0 cm)</option><option value="Letter">Letter (21,6 × 27,9 cm)</option><option value="Square">Square (21,0 × 21,0 cm)</option></select></label>
+<div class="pv"><div id="pvb"></div><div><b id="pvt"></b><br><span id="pvd"></span></div></div>
+<p class="hint">Ukuran ini dipakai di setiap prompt halaman. Ukuran cetak presisi tetap dikunci saat layout final di software desain.</p>
+</fieldset>
+
+<fieldset><legend>Generator Kode (hasil pasti benar)</legend>
+<p class="hint">Untuk teka-teki silang, cari kata, sandi Caesar, dan labirin. Hasilnya dihitung program, bukan ditebak AI. Unduh SVG lalu tempel ke lembar, atau cetak langsung.</p>
+<label class="f">Jenis<select id="gk"><option value="c">Teka-Teki Silang</option><option value="w">Cari Kata</option><option value="s">Sandi Caesar</option><option value="m">Labirin Logika (selingan)</option></select></label>
+<label class="f" id="gkm">Ukuran labirin<select id="gks"><option value="8">Mudah (8x8)</option><option value="11" selected>Sedang (11x11)</option><option value="15">Sulit (15x15)</option><option value="20">Sangat sulit (20x20)</option></select></label>
+<label class="f" id="gkgl" style="display:none">Geser huruf (kunci sandi)<select id="gkg"><option value="1">1</option><option value="2">2</option><option value="3" selected>3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option><option value="14">14</option><option value="15">15</option><option value="16">16</option><option value="17">17</option><option value="18">18</option><option value="19">19</option><option value="20">20</option><option value="21">21</option><option value="22">22</option><option value="23">23</option><option value="24">24</option><option value="25">25</option></select></label>
+<label class="f" id="gkwl" style="display:none"><span id="gkwt">Daftar kata</span><textarea id="gkw" rows="5" style="min-height:0"></textarea></label>
+<label><input type="checkbox" id="gkk"> Tampilkan kunci jawaban</label>
+<div class="bar"><button id="gkb">Buat</button><button class="alt" id="gkd">Unduh SVG</button><button class="alt" id="gkp">Cetak</button></div><p class="hint" id="gkh"></p><div id="gko"></div>
+</fieldset>
+
+<div class="out"><div class="oh"><h2>Prompt per halaman</h2><div class="cnt" title="Jumlah prompt yang sudah disalin atau diunduh di browser ini"><span id="cn">0</span><small>prompt dihasilkan</small></div></div><p class="hint" id="cnt"></p><div id="cards"></div><div class="bar"><button id="cp">Salin semua</button><button class="alt" id="dl">Unduh .txt</button><span id="st" role="status"></span></div></div>
+</div>
+
+<div id="cpm" hidden role="dialog" aria-label="Salin manual"><div class="cpb"><p>Browser memblokir penyalinan otomatis. Teks sudah terpilih: tekan Ctrl+C (di HP: tahan lalu pilih Salin).</p><textarea id="cpt" readonly></textarea><button type="button" id="cpx">Tutup</button></div></div>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const val=n=>{const e=document.getElementById(n);return e?e.value:(document.querySelector(`input[name=${n}]:checked`)||{}).value};
+/* ===== Usia dan kelas SMP (Kurikulum Merdeka, Fase D) ===== */
+const AGE=[
+{l:"Kelas 7 SMP (12–13 tahun)",d:"teks bacaan 2-3 paragraf, istilah ilmiah dasar, soal pemahaman dan analisis sederhana",md:"bilangan bulat dan pecahan, bentuk aljabar dasar, perbandingan",p:5,q:5,b:"12–13 tahun",u:"Kelas 7 SMP",gr:"12x12",f:0,bc:5},
+{l:"Kelas 8 SMP (13–14 tahun)",d:"teks bacaan 3-4 paragraf, istilah ilmiah, soal analisis dan penerapan",md:"persamaan dan fungsi linear, sistem persamaan, Teorema Pythagoras",p:6,q:6,b:"13–14 tahun",u:"Kelas 8 SMP",gr:"14x14",f:1,bc:7},
+{l:"Kelas 9 SMP (14–15 tahun)",d:"teks bacaan beberapa paragraf, soal penalaran tingkat lanjut dan pemecahan masalah kontekstual",md:"bilangan berpangkat, fungsi dan persamaan kuadrat, statistika dan peluang",p:6,q:6,b:"14–15 tahun",u:"Kelas 9 SMP",gr:"15x15",f:2,bc:9}];
+const esc=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;");
+let FR=0,AKF=1;
+/* ===== Aktivitas SMP =====
+   n=nama, s=keterangan, g=kelompok, f=pembuat prompt, h=sulit untuk AI gambar, m=perlu cek angka, nf=tanpa teks soal */
+const GA=["Soal dan Latihan","Literasi dan Bahasa","Numerasi","IPA, IPS, dan Pengetahuan","Logika dan Informatika","Seni dan Prakarya","Karakter dan Proyek"];
+const prof=c=>{const U=c.T.toUpperCase();
+if(c.po)return{t:"PROFIL "+U,x:["Biodata","Nama","Lahir","Wafat","Asal","Peran"],d:`halaman profil polos hitam-putih: judul besar "PROFIL ${U}" di atas, kolom identitas, ilustrasi line art kecil tokoh atau ikon tema ${c.T}, tabel biodata kosong (Nama, Lahir, Wafat, Asal, Peran) untuk diisi, dan 3 pertanyaan uraian dengan garis jawaban. Tanpa blok lain.`};
+const b=c.bl,x=["PROFIL",c.T,"Mengenal "+c.T,c.a.b],p=[`Atas: lencana usia bulat "${c.a.b}" di kanan; banner judul bertingkat: pita "PROFIL" + papan nama besar "${c.T}" + subjudul "Mengenal ${c.T}".`,`Kiri-tengah: ilustrasi besar tokoh atau objek utama ${c.T} dalam bingkai rapi, dengan biodata ringkas di bawahnya.`];
+if(b.includes("Linimasa")){x.push("Linimasa");p.push(`Tengah: "Linimasa" garis waktu horizontal dengan 4-6 peristiwa penting bertanggal.`)}
+if(b.includes("Fakta Penting")){x.push("Fakta Penting");p.push(`Tengah-kanan: "Fakta Penting" 4-5 kotak info beraksen warna (ikon bulat + label + isi singkat).`)}
+if(b.includes("Kontribusi dan Keteladanan")){x.push("Kontribusi dan Keteladanan");p.push(`Bawah tengah: "Kontribusi dan Keteladanan" berisi 3-5 kartu bergambar berjajar + 1-2 kalimat tiap kartu.`)}
+if(b.includes("Ringkasan Kisah")){x.push("Ringkasan Kisah");p.push(`Bawah: "Ringkasan Kisah" kotak teks putih (5-6 kalimat sesuai usia) dengan ilustrasi di sampingnya.`)}
+if(b.includes("Pertanyaan Refleksi")){x.push("Pertanyaan Refleksi");p.push(`Pojok bawah: "Pertanyaan Refleksi" 2-3 pertanyaan pemantik dengan garis jawaban.`)}
+p.push('Latar bersih dengan aksen warna sesuai tema. Isi fakta, kartu, dan ringkasan hanya fakta umum yang akurat (nama, tanggal lahir, jabatan, jasa); jika ragu tulis "[perlu diverifikasi]"; jangan mengarang.');
+return{t:"Profil "+c.T,x,d:p.join(" ")}};
+const S=(n,s,g,f,o)=>Object.assign({n,s,g,f},o||{});
+const TB=[
+S("Pilihan Ganda","soal pilihan A-D","Soal dan Latihan",c=>({t:"Pilihan Ganda",x:["Pilihlah satu jawaban yang paling tepat."],d:`${c.a.q} soal pilihan ganda tentang ${c.T} (${c.a.d}); tiap soal berisi pertanyaan 1-3 baris dan 4 pilihan berlabel A, B, C, D dalam kotak; satu jawaban benar dengan pengecoh yang masuk akal; sertakan 1-2 soal berbasis gambar, tabel, atau data kecil. Ada ruang untuk melingkari jawaban.`})),
+S("Isian Singkat","lengkapi jawaban","Soal dan Latihan",c=>({t:"Isian Singkat",x:["Lengkapilah kalimat berikut dengan jawaban yang tepat.","Bank Kata"],d:`${c.a.q+1} kalimat atau soal pendek tentang ${c.T} dengan titik-titik untuk satu istilah atau angka; kotak "Bank Kata" berisi pilihan istilah termasuk 2 pengecoh. Tingkat: ${c.a.d}.`})),
+S("Uraian","soal esai berjenjang","Soal dan Latihan",c=>({t:"Soal Uraian",x:["Jawablah pertanyaan berikut dengan lengkap."],d:`${c.I<2?3:4} soal uraian tentang ${c.T} secara berjenjang (1 pemahaman, 1 penerapan, 1-2 analisis atau penalaran); tiap soal diikuti 3-4 baris tulis jawaban; boleh ada satu gambar, tabel, atau kutipan singkat pendukung.`})),
+S("Menjodohkan","tarik garis istilah ke pasangannya","Soal dan Latihan",c=>({t:"Menjodohkan",x:["Tarik garis dari istilah ke pasangannya yang tepat."],d:`${c.a.p} istilah atau konsep tentang ${c.T} di kolom kiri dan ${c.a.p+1} definisi atau pasangan di kolom kanan (urutan diacak, 1 pengecoh); titik penghubung di kedua sisi.`})),
+S("Benar atau Salah","dengan alasan","Soal dan Latihan",c=>({t:"Benar atau Salah?",x:["Lingkari B jika benar atau S jika salah, lalu tulis alasan atau perbaikannya.","B","S","Alasan"],d:`${c.a.p} pernyataan tentang ${c.T}; tiap pernyataan punya pilihan "B" dan "S" untuk dilingkari serta garis kecil "Alasan" untuk menulis alasan atau memperbaiki pernyataan yang salah.`})),
+S("Membaca dan Menjawab","teks bacaan + pertanyaan","Literasi dan Bahasa",c=>({t:"Membaca dan Menjawab",x:["Bacalah teks berikut, lalu jawab pertanyaan."],d:`kotak teks bacaan ${[2,3,3][c.I]} paragraf (sekitar ${c.a.bc} kalimat) tentang ${c.T} dengan 1 ilustrasi pendukung; di bawahnya ${c.I?5:4} pertanyaan berjenjang (isi bacaan, makna kosakata, inferensi${c.I?", dan kesimpulan atau pendapat":""}) dengan garis jawaban.`})),
+S("Analisis Unsur Teks","tabel unsur + bukti dari teks","Literasi dan Bahasa",c=>({t:"Analisis Unsur Teks",x:["Analisislah teks berikut.","Unsur","Bukti dari teks"],d:`kutipan teks pendek (cerita, puisi, atau berita) tentang ${c.T} dalam kotak, lalu tabel analisis kosong dengan kolom "Unsur" (misalnya tema, tokoh, latar, amanat, atau struktur dan kaidah kebahasaan) dan "Bukti dari teks", minimal 5 baris.`})),
+S("Menulis Teks","kerangka menulis + cek tulisan","Literasi dan Bahasa",c=>({t:"Menulis Teks",x:["Susunlah tulisanmu.","Ide Pokok","Cek Tulisanku"],d:`kerangka menulis tentang ${c.T}: kotak "Struktur Teks" (pembuka, isi, penutup), kotak ide pokok dan kata kunci, 8-10 baris tulis, dan daftar centang "Cek Tulisanku" 4 butir (ejaan, kalimat efektif, struktur, pilihan kata).`})),
+S("Kosakata dan Istilah Kunci","glosarium","Literasi dan Bahasa",c=>({t:"Istilah Kunci",x:["Istilah","Arti dengan kata-kataku","Contoh"],d:`tabel 3 kolom "Istilah", "Arti dengan kata-kataku", "Contoh" dengan ${c.a.p+2} baris; kolom Istilah sudah berisi istilah penting tentang ${c.T}, dua kolom lainnya kosong; di atas tabel ada kotak petunjuk singkat.`})),
+S("Vocabulary and Grammar","bahasa Inggris","Literasi dan Bahasa",c=>({t:"Vocabulary and Grammar",x:["A. Match the words with their meanings.","B. Complete the sentences.","C. Make two sentences."],d:`tiga bagian bertema ${c.T}: (A) mencocokkan ${c.a.p} kata dengan arti atau gambar (garis penghubung); (B) ${c.a.p} kalimat rumpang dengan pilihan kata atau bentuk tenses yang benar; (C) dua baris tulis untuk membuat kalimat sendiri. Instruksi dalam Bahasa Inggris sederhana, level SMP.`})),
+S("Dialog dan Percakapan","lengkapi dialog","Literasi dan Bahasa",c=>({t:"Dialog dan Percakapan",x:["Lengkapilah dialog berikut."],d:`dialog 6-8 baris dalam balon percakapan antara dua tokoh bertema ${c.T}, dengan 3-4 bagian dikosongkan; kotak pilihan kata atau kalimat di bawahnya; lalu 3 baris tulis untuk membuat dialog singkat sendiri.`})),
+S("Cari Kata","kisi huruf dari program","Literasi dan Bahasa",c=>({t:"Cari Kata",x:["Temukan kata-kata dalam kotak huruf."],d:`kisi huruf ${c.a.gr} dengan ${5+c.I} kata kunci bertema ${c.T} tersembunyi (mendatar dan menurun), daftar kata di samping kisi dengan kotak centang.`}),{h:1}),
+S("Teka-Teki Silang","petunjuk teks","Literasi dan Bahasa",c=>({t:"Teka-Teki Silang",x:["Isilah teka-teki silang berikut.","Mendatar","Menurun"],d:`teka-teki silang dengan ${5+c.I} kata bertema ${c.T}; petunjuk teks bernomor di bawah kisi (kolom Mendatar dan Menurun); kotak jawaban saling bersilang.`}),{h:1}),
+S("Soal Cerita Matematika","diketahui, ditanya, jawab","Numerasi",c=>({t:"Soal Cerita Matematika",x:["Selesaikan soal cerita berikut.","Diketahui","Ditanya","Penyelesaian"],d:`${c.I<2?3:4} soal cerita kontekstual bertema ${c.T}; tiap soal punya ilustrasi situasi, 2-3 kalimat soal, dan kotak "Diketahui", "Ditanya", "Penyelesaian" yang kosong. Materi: ${c.a.md}.`}),{m:1}),
+S("Aljabar dan Persamaan","latihan operasi aljabar","Numerasi",c=>({t:"Aljabar dan Persamaan",x:["Selesaikan soal-soal berikut.","Tantangan"],d:`latihan ${["bentuk aljabar (menyederhanakan dan menjabarkan) serta persamaan linear satu variabel","persamaan garis lurus dan sistem persamaan linear dua variabel","bilangan berpangkat, bentuk akar, dan persamaan kuadrat"][c.I]}: 6-8 soal bernomor dalam kotak rapi dengan ruang langkah penyelesaian; satu soal berlabel "Tantangan". Soal dan angka harus benar secara matematis.`}),{m:1}),
+S("Geometri","luas, volume, sudut","Numerasi",c=>({t:"Geometri",x:["Hitunglah dengan teliti.","Diketahui","Penyelesaian"],d:`latihan ${["garis, sudut, segitiga, dan segiempat (keliling dan luas)","Teorema Pythagoras, lingkaran, dan bangun ruang sisi datar (luas permukaan dan volume)","kekongruenan, kesebangunan, dan bangun ruang sisi lengkung (tabung, kerucut, bola)"][c.I]}: 4-5 gambar bangun dengan ukuran bertanda dan kotak penyelesaian kosong; gambar akurat dan proporsional; konteks ${c.T}.`}),{m:1}),
+S("Membaca Diagram dan Data","tabel, grafik, statistika","Numerasi",c=>({t:"Membaca Diagram dan Data",x:["Bacalah data, lalu jawab pertanyaan."],d:`satu tabel frekuensi dan satu diagram (${c.I<2?"batang atau garis":"batang, lingkaran, atau garis"}) berisi data tentang ${c.T} dengan label sumbu jelas; 4-5 pertanyaan (membaca data, rata-rata, modus, median${c.I>1?", dan peluang sederhana":""}); kotak jawaban kosong.`}),{m:1}),
+S("Koordinat dan Grafik","bidang Kartesius","Numerasi",c=>({t:"Koordinat dan Grafik",x:["Tentukan koordinat dan gambar grafiknya.","x","y"],d:`bidang koordinat Kartesius (sumbu x dan y bernomor dengan kisi) berisi titik-titik bertema ${c.T}; tugas: menentukan koordinat titik, melengkapi tabel nilai (x, y), menggambar garis atau grafik, dan menjawab 2 pertanyaan.`}),{m:1}),
+S("Perbandingan, Skala, dan Persen","soal kontekstual","Numerasi",c=>({t:"Perbandingan, Skala, dan Persen",x:["Selesaikan soal berikut dengan langkah yang jelas."],d:`${c.a.p} soal kontekstual bertema ${c.T}: perbandingan senilai dan berbalik nilai, skala peta, serta persen (diskon, bunga, atau persentase data); tiap soal dengan kotak penyelesaian kosong.`}),{m:1}),
+S("Pola Bilangan dan Barisan","lengkapi pola","Numerasi",c=>({t:"Pola Bilangan dan Barisan",x:["Lengkapilah pola berikut."],d:`5 soal pola tentang ${c.T}: lengkapi 2 suku berikutnya, tuliskan aturan pola, dan satu soal suku ke-n; satu pola bergambar yang berkembang pada kisi dengan tabel suku kosong.`}),{m:1}),
+S("Melabeli Gambar","diagram ilmiah + bank istilah","IPA, IPS, dan Pengetahuan",c=>({t:"Melabeli Gambar",x:["Beri label pada gambar dengan istilah yang tepat.","Bank Istilah"],d:`satu diagram atau ilustrasi ilmiah besar tentang ${c.T} dengan 6-8 bagian bertanda panah bernomor dan kotak label kosong; kotak "Bank Istilah" berisi nama bagian (urutan acak); gambar akurat secara ilmiah dan bergaya buku teks.`})),
+S("Praktikum dan Percobaan","hipotesis, data, kesimpulan","IPA, IPS, dan Pengetahuan",c=>({t:"Praktikum dan Percobaan",x:["Tujuan","Alat dan Bahan","Langkah Kerja","Hipotesisku","Data Pengamatan","Analisis","Kesimpulan"],d:`LKPD praktikum tentang ${c.T}: judul percobaan, "Tujuan", "Alat dan Bahan" bergambar, "Langkah Kerja" 4-5 langkah bernomor, "Hipotesisku", tabel data pengamatan kosong 4-5 baris, kolom "Analisis" dan "Kesimpulan".`})),
+S("Diagram Alur dan Siklus","lengkapi diagram","IPA, IPS, dan Pengetahuan",c=>({t:"Diagram Alur dan Siklus",x:["Lengkapilah diagram berikut."],d:`diagram alur atau siklus tentang ${c.T} dengan 5-6 kotak tahap dihubungkan panah; sebagian kotak sudah berisi teks pendek dan gambar, sebagian kosong; daftar pilihan istilah di bawah diagram.`})),
+S("Peta Konsep","konsep utama + cabang","IPA, IPS, dan Pengetahuan",c=>({t:"Peta Konsep",x:["Lengkapilah peta konsep berikut."],d:`peta konsep tentang ${c.T}: kotak konsep utama di tengah, 5-6 kotak cabang dihubungkan panah berlabel kata penghubung; sebagian kotak sudah terisi, sebagian kosong; kotak "Bank Kata" di bawah.`})),
+S("Peta dan Letak Wilayah","membaca dan menandai peta","IPA, IPS, dan Pengetahuan",c=>({t:"Peta dan Letak Wilayah",x:["Bacalah peta, lalu kerjakan tugas.","Skala","Legenda"],d:`peta sederhana yang berkaitan dengan ${c.T} (Indonesia atau kawasan terkait) dengan garis lintang dan bujur, legenda, dan skala; tugas: memberi label 5-6 lokasi dan menjawab 3 pertanyaan tentang letak, jarak, dan skala. Peta harus akurat.`}),{m:1}),
+S("Linimasa Peristiwa","urutan waktu sejarah","IPA, IPS, dan Pengetahuan",c=>({t:"Linimasa Peristiwa",x:["Lengkapilah linimasa berikut.","Sebab","Akibat"],d:`garis waktu horizontal dengan 5-6 titik peristiwa tentang ${c.T}; sebagian tahun dan keterangan sudah terisi, sebagian kosong; kartu peristiwa acak di bawah untuk dicocokkan; 2 pertanyaan sebab dan akibat dengan garis jawaban.`}),{m:1}),
+S("Studi Kasus","analisis masalah nyata","IPA, IPS, dan Pengetahuan",c=>({t:"Studi Kasus",x:["Bacalah kasus berikut, lalu analisis.","Apa masalahnya?","Apa penyebabnya?","Apa dampaknya?","Apa solusimu?"],d:`satu kasus nyata atau ilustratif tentang ${c.T} dalam kotak (4-6 kalimat) dengan ilustrasi, diikuti 4 pertanyaan berjenjang dengan garis tulis: masalah, penyebab, dampak, dan solusi.`})),
+S("Tabel Klasifikasi","bandingkan dan kelompokkan","IPA, IPS, dan Pengetahuan",c=>({t:"Tabel Klasifikasi",x:["Lengkapilah tabel berikut."],d:`tabel perbandingan atau klasifikasi tentang ${c.T} dengan 3-4 kolom dan 5-6 baris; beberapa sel sudah terisi sebagai contoh, sisanya kosong; petunjuk atau bank jawaban singkat di atas tabel.`})),
+S("Profil Tokoh","layout lengkap","IPA, IPS, dan Pengetahuan",prof),
+S("Teka-Teki Logika","penalaran dan analogi","Logika dan Informatika",c=>({t:"Teka-Teki Logika",x:["Gunakan penalaranmu.","Alasan"],d:`${c.I<2?3:4} soal penalaran bertema ${c.T}: deret gambar atau bilangan, analogi, atau teka-teki berbasis petunjuk dengan tabel eliminasi kecil; tiap soal punya ruang menulis alasan.`})),
+S("Labirin","puzzle jalur","Logika dan Informatika",c=>({t:"Labirin",x:["MULAI","SELESAI"],d:`satu labirin ${["sedang","cukup rumit","rumit"][c.I]} dengan titik MULAI di kiri atas dan SELESAI di kanan bawah; hiasan kecil bertema ${c.T} di tepi; jalur bersih dan hanya satu jalan keluar. Tanpa tulisan lain di labirin.`}),{h:1,nf:1}),
+S("Algoritma dan Flowchart","diagram alir","Logika dan Informatika",c=>({t:"Algoritma dan Flowchart",x:["Lengkapilah diagram alir berikut.","Mulai","Selesai","Ya","Tidak"],d:`diagram alir (flowchart) sederhana tentang ${c.T} atau kegiatan sehari-hari dengan simbol mulai dan selesai (oval), proses (persegi panjang), dan keputusan (belah ketupat) berpanah; sebagian simbol kosong untuk dilengkapi; satu soal "Berapa output jika input = ..." dengan tabel jejak (trace) kosong.`})),
+S("Debugging Algoritma","temukan dan perbaiki kesalahan","Logika dan Informatika",c=>({t:"Debugging Algoritma",x:["Temukan kesalahan pada langkah berikut, lalu perbaiki.","Baris","Kesalahan","Perbaikan"],d:`pseudokode 8-10 baris bernomor (Bahasa Indonesia sederhana) tentang ${c.T} yang mengandung 2-3 kesalahan; tabel "Baris | Kesalahan | Perbaikan" kosong untuk diisi.`})),
+S("Sandi dan Kriptografi","sandi Caesar","Logika dan Informatika",c=>({t:"Sandi dan Kriptografi",x:["Pecahkan sandi berikut.","Geser 3"],d:`sandi Caesar (geser 3): roda sandi dua lingkaran huruf A-Z di tengah, pesan sandi pendek bertema ${c.T}; tugas: menerjemahkan 2 kata sandi dan menyandikan 1 kata, dengan tabel huruf kosong.`}),{h:1,m:1}),
+S("Sketsa dan Desain","rancangan karya","Seni dan Prakarya",c=>({t:"Sketsa dan Desain",x:["Rancanglah karyamu.","Konsep","Bahan dan Alat"],d:`lembar sketsa dan rancangan bertema ${c.T}: kotak gambar besar berbingkai, kotak "Konsep", daftar "Bahan dan Alat", dan 3 baris keterangan; ruang judul rancangan untuk diisi siswa.`})),
+S("Poster dan Infografis","rancang poster","Seni dan Prakarya",c=>({t:"Poster dan Infografis",x:["Rancanglah posternya.","Judul","Slogan","Cek Posterku"],d:`kerangka poster atau infografis kosong tentang ${c.T}: tata letak judul, 3 blok isi, kotak ikon kosong, dan slogan; daftar centang "Cek Posterku" 4 butir; contoh tata letak kecil di sudut.`})),
+S("Apresiasi Karya Seni","menganalisis karya","Seni dan Prakarya",c=>({t:"Apresiasi Karya Seni",x:["Amatilah karya berikut.","Yang kulihat","Unsur seni","Kesanku","Pesan karya"],d:`ilustrasi karya seni (batik, tari, alat musik, atau lukisan) yang berkaitan dengan ${c.T} dalam bingkai besar, dan tabel apresiasi kosong: "Yang kulihat", "Unsur seni", "Kesanku", "Pesan karya".`})),
+S("Notasi dan Ritme","musik","Seni dan Prakarya",c=>({t:"Notasi dan Ritme",x:["Lengkapilah birama berikut."],d:`lembar musik bertema ${c.T}: paranada (5 garis) dengan 4 birama kosong, tabel nilai nada (not 1 ketuk, 1/2 ketuk, 2 ketuk), dan 3 soal: menulis jumlah ketukan, melengkapi birama, dan menebalkan melodi sederhana.`}),{h:1,m:1}),
+S("Mewarnai Ornamen","batik, mandala, ornamen","Seni dan Prakarya",c=>({t:"Mewarnai Ornamen",x:["Warnai ornamen dengan kombinasi warna pilihanmu.","Palet Warna"],d:`satu pola ornamen simetris (batik, mandala, atau motif Nusantara) bertema ${c.T} berupa line art hitam-putih dengan garis tebal dan bidang luas; di pojok kotak "Palet Warna" berisi 5 lingkaran kosong untuk memilih warna.`})),
+S("Prakarya dan Rencana Kerja","rencana produk","Seni dan Prakarya",c=>({t:"Rencana Karya",x:["Ide Produk","Alat dan Bahan","Langkah Kerja","Evaluasi"],d:`lembar rencana karya (kerajinan, rekayasa, budi daya, atau pengolahan) tentang ${c.T}: kotak "Ide Produk", daftar alat dan bahan, 4 langkah kerja bernomor, ruang sketsa produk, tabel anggaran sederhana (bahan, jumlah, harga) kosong, dan kolom "Evaluasi".`})),
+S("Naskah Drama","kerangka naskah","Seni dan Prakarya",c=>({t:"Naskah Drama",x:["Tokoh","Latar","Adegan 1","Adegan 2","Adegan 3"],d:`kerangka naskah drama pendek tentang ${c.T}: kotak "Tokoh" untuk 3-4 tokoh, kotak "Latar", format dialog (nama tokoh, titik dua, ucapan, arahan lakon dalam kurung), 3 adegan dengan garis tulis, dan daftar centang kesiapan pementasan.`})),
+S("Refleksi Diri","refleksi belajar","Karakter dan Proyek",c=>({t:"Refleksi Diri",x:["Hari ini aku belajar...","Yang masih membingungkan...","Rencanaku untuk memperbaiki...","Tingkat pemahamanku"],d:`kolom refleksi "Hari ini aku belajar...", "Yang masih membingungkan...", "Rencanaku untuk memperbaiki...", skala pemahaman 1-5 (bintang), dan 2 pertanyaan pemantik karakter bertema ${c.T}.`})),
+S("Proyek Kelompok","rencana dan peran","Karakter dan Proyek",c=>({t:"Proyek Kelompok",x:["Proyek Kelompok","Tujuan","Pembagian Tugas","Langkah Kerja","Hasil"],d:`lembar proyek kelompok bertema ${c.T}: kolom nama kelompok, tujuan, tabel pembagian tugas (nama, peran), alat dan bahan, langkah kerja bernomor, ruang rancangan, serta kolom hasil dan rencana presentasi.`})),
+S("Pro dan Kontra","debat dan diskusi","Karakter dan Proyek",c=>({t:"Pro dan Kontra",x:["Setuju","Tidak setuju","Kesimpulan dan posisiku"],d:`lembar diskusi: pernyataan isu tentang ${c.T} di bagian atas, dua kolom "Setuju (alasan dan bukti)" dan "Tidak setuju (alasan dan bukti)" masing-masing 3 baris, serta kotak "Kesimpulan dan posisiku".`})),
+S("Jurnal Belajar","3-2-1","Karakter dan Proyek",c=>({t:"Jurnal Belajar",x:["3 hal yang kupelajari","2 hal yang menarik","1 pertanyaanku"],d:`jurnal belajar format 3-2-1 tentang ${c.T}: tiga baris "3 hal yang kupelajari", dua baris "2 hal yang menarik", satu kotak "1 pertanyaanku", dan ruang sketsa catatan visual.`})),
+S("Penilaian Diri dan Rubrik","rubrik skala 1-4","Karakter dan Proyek",c=>({t:"Penilaian Diri",x:["Kriteria","Bukti","Total Skor"],d:`tabel rubrik penilaian diri 4-5 kriteria tentang ${c.T} dengan skala 1-4 (kotak centang), kolom "Bukti" kosong, dan kotak "Total Skor".`})),
+S("Lainnya","",null,c=>{const k=$("#akx").value.trim()||"[isi aktivitas]";return{t:k,x:[],d:`aktivitas "${k}" bertema ${c.T}, dirancang sesuai usia SMP: area kerja besar, ilustrasi atau data pendukung bertema, dan kotak jawaban atau garis tulis seperlunya.`}})];
+const AK=TB.map(a=>a.n+(a.s?` (${a.s})`:"")),ACT=TB.map(a=>c=>{const r=a.f(c);r.fr=a.nf?0:1;return r}),OTH=TB.length-1;
+function renderAkt(){const on=new Set(AKF?[AK[0]]:$$(".ak:checked").map(x=>x.value));AKF=0;$("#akt").innerHTML=GA.map(g=>{const v=TB.map((a,j)=>[a,j]).filter(([a])=>a.g==g);return v.length?`<div class="ag">${g}</div>`+v.map(([a,j])=>`<label><input type="checkbox" class="ak" value="${AK[j]}"${on.has(AK[j])?" checked":""}> ${a.n}</label>`).join(""):""}).join("")}
+/* ===== Mata pelajaran SMP (Kurikulum Merdeka, Fase D): [nama, topik kelas 7, kelas 8, kelas 9] ===== */
+const DM=[
+["Pendidikan Agama Islam dan Budi Pekerti","Iman kepada Allah dan Asmaul Husna|Akhlak Terpuji dan Tercela|Salat dan Thaharah|Kisah Nabi Muhammad SAW","Iman kepada Malaikat dan Kitab Allah|Puasa dan Zakat|Menghindari Perilaku Tercela|Dakwah Rasulullah SAW","Iman kepada Rasul, Hari Akhir, Qada dan Qadar|Haji dan Umrah|Sejarah Peradaban Islam|Toleransi dan Kerukunan Umat Beragama"],
+["Pendidikan Agama Kristen dan Budi Pekerti","Allah Pencipta dan Pemelihara|Manusia Citra Allah|Hidup dalam Kasih dan Persaudaraan","Yesus Kristus Teladan Hidup|Peran Gereja dan Pelayanan|Hidup Jujur dan Bertanggung Jawab","Iman, Pengharapan, dan Kasih|Menjaga Ciptaan Tuhan|Menghargai Keberagaman dan Perdamaian"],
+["Pendidikan Agama Katolik dan Budi Pekerti","Allah Bapa Pencipta|Pribadi Yesus Kristus|Hidup Bersama dalam Gereja","Sakramen dan Perayaan Iman|Panggilan Hidup Beriman|Menghormati Martabat Manusia","Peran Umat Katolik di Masyarakat|Cinta Kasih dan Keadilan|Dialog Antaragama"],
+["Pendidikan Agama Hindu dan Budi Pekerti","Tri Hita Karana|Panca Sraddha|Tat Twam Asi","Catur Marga Yoga|Hari Raya Hindu|Dharma dan Karma","Tri Kaya Parisudha|Catur Purusartha|Kitab Suci Weda"],
+["Pendidikan Agama Buddha dan Budi Pekerti","Tiratana (Tiga Permata)|Hukum Karma|Kebajikan dan Cinta Kasih (Metta)","Empat Kebenaran Mulia|Hari Raya Waisak|Pancasila Buddhis","Jalan Mulia Berunsur Delapan|Riwayat Sang Buddha|Toleransi dan Kerukunan"],
+["Pendidikan Agama Khonghucu dan Budi Pekerti","Wu Chang (Lima Kebajikan)|Xiao (Bakti kepada Orang Tua)|Hari Raya Imlek","Kitab Si Shu|Ren (Cinta Kasih) dan Li (Kesusilaan)|Nabi Kongzi","Zhong Shu (Setia dan Tepa Selira)|Kerukunan Antarumat Beragama|Hidup Berintegritas"],
+["Pendidikan Pancasila","Sejarah Perumusan Pancasila|Norma dan Aturan dalam Masyarakat|UUD NRI Tahun 1945|Keragaman Suku, Agama, dan Budaya","Pancasila sebagai Ideologi dan Dasar Negara|Hak Asasi Manusia (HAM)|Bela Negara|Persatuan dan Keberagaman","Pancasila sebagai Ideologi Terbuka|Sistem Pemerintahan Indonesia|Pemilu dan Demokrasi|Hubungan Internasional dan Politik Luar Negeri"],
+["Bahasa Indonesia","Teks Deskripsi|Teks Narasi (Cerita Fantasi)|Teks Prosedur|Teks Laporan Hasil Observasi|Puisi (Diksi dan Majas)|Fabel dan Legenda","Teks Berita|Teks Eksposisi|Teks Ulasan|Teks Drama|Teks Iklan dan Slogan","Teks Argumentasi|Pidato Persuasif|Teks Eksplanasi|Cerpen dan Unsur Intrinsik|Teks Diskusi|Resensi Buku"],
+["Matematika","Bilangan Bulat dan Pecahan|Bentuk Aljabar|Persamaan dan Pertidaksamaan Linear Satu Variabel|Perbandingan Senilai dan Berbalik Nilai|Garis dan Sudut|Segitiga dan Segiempat|Penyajian Data (Statistika)","Pola Bilangan|Koordinat Kartesius dan Fungsi|Persamaan Garis Lurus|Sistem Persamaan Linear Dua Variabel|Teorema Pythagoras|Lingkaran|Bangun Ruang Sisi Datar","Bilangan Berpangkat dan Bentuk Akar|Transformasi Geometri|Kekongruenan dan Kesebangunan|Bangun Ruang Sisi Lengkung|Fungsi dan Persamaan Kuadrat|Statistika dan Peluang"],
+["Ilmu Pengetahuan Alam (IPA)","Pengukuran dan Besaran|Klasifikasi Makhluk Hidup|Zat dan Karakteristiknya|Suhu, Kalor, dan Pemuaian|Ekosistem dan Interaksi Makhluk Hidup|Energi dan Perubahannya","Gerak dan Gaya|Usaha dan Pesawat Sederhana|Getaran, Gelombang, dan Bunyi|Cahaya dan Alat Optik|Sistem Pencernaan Manusia|Sistem Peredaran Darah dan Pernapasan|Tekanan Zat dan Penerapannya|Struktur Tumbuhan dan Fotosintesis","Kelistrikan dan Rangkaian Listrik|Kemagnetan dan Induksi Elektromagnetik|Pewarisan Sifat (Genetika)|Sistem Reproduksi Manusia|Bioteknologi|Pemanasan Global dan Perubahan Iklim|Bumi dan Antariksa"],
+["Ilmu Pengetahuan Sosial (IPS)","Letak Geografis dan Kondisi Alam Indonesia|Interaksi Sosial dan Lembaga Sosial|Keragaman Sosial Budaya|Kegiatan Ekonomi dan Pelaku Ekonomi|Sejarah Masa Praaksara","Kerajaan Hindu-Buddha di Nusantara|Kerajaan Islam di Nusantara|Kedatangan Bangsa Eropa dan Kolonialisme|Perdagangan, Pasar, dan Harga|Dinamika Penduduk|Perubahan Sosial dan Budaya","Pergerakan Nasional Indonesia|Proklamasi dan Revolusi Kemerdekaan|Perdagangan Internasional|Globalisasi dan Dampaknya|Kerja Sama Antarnegara dan ASEAN"],
+["Bahasa Inggris","Introducing Myself and Others|Describing People, Animals, and Things|Daily Activities (Simple Present)|My School and Neighborhood","Past Experiences (Simple Past)|Narrative Text (Legends and Fables)|Procedure Text|Giving Directions and Instructions|Announcements and Notices","Recount Text|News Item|Expressing Opinions and Arguments|Future Plans (Will and Be Going To)|Reading Advertisements and Brochures|Environmental Issues"],
+["Informatika","Berpikir Komputasional (Dekomposisi, Pola, Abstraksi)|Sistem Komputer (Perangkat Keras dan Lunak)|Literasi Digital dan Aplikasi Perkantoran|Keamanan dan Etika Digital","Jaringan Komputer dan Internet|Algoritma dan Pemrograman Dasar|Analisis Data|Kecerdasan Artifisial dan Dampaknya","Algoritma dan Pemrograman (Percabangan dan Perulangan)|Pengolahan dan Visualisasi Data|Keamanan Siber dan Privasi|Proyek Praktika Lintas Bidang"],
+["Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)","Kebugaran Jasmani|Permainan Bola Besar (Sepak Bola, Voli, Basket)|Atletik (Lari dan Lompat)|Senam Lantai|Pola Hidup Sehat dan Gizi Seimbang","Permainan Bola Besar (Servis, Passing, Dribble)|Atletik (Lempar dan Tolak)|Pencak Silat|Kesehatan Reproduksi Remaja|Pertolongan Pertama pada Cedera","Strategi Permainan Bola Besar|Kebugaran dan Program Latihan|Senam Irama|Bahaya Narkoba, Merokok, dan Alkohol|Keselamatan dan Pertolongan Pertama"],
+["Seni, Budaya, dan Prakarya: Seni (Musik, Rupa, Teater, Tari)","Unsur Musik dan Notasi|Seni Rupa Dua Dimensi (Ilustrasi)|Tari Daerah|Pantomim dan Teater Dasar|Seni Batik dan Ornamen Nusantara","Musik Tradisional Nusantara|Seni Rupa Tiga Dimensi dan Kriya|Tari Kreasi|Teater Tradisional|Poster dan Desain Grafis","Musik Ansambel dan Aransemen|Seni Rupa Murni dan Terapan|Tari Kontemporer|Drama dan Pementasan|Pameran dan Apresiasi Karya"],
+["Seni, Budaya, dan Prakarya: Prakarya","Kerajinan Bahan Alam|Rekayasa Teknologi Sederhana|Budi Daya Tanaman Hias|Pengolahan Makanan Nabati","Kerajinan Bahan Buatan|Rekayasa Alat Sederhana|Budi Daya Perikanan|Pengolahan Hasil Pertanian","Kerajinan dan Produk Kreatif|Rekayasa Teknologi Tepat Guna|Budi Daya Ternak|Pengolahan Makanan Awet"],
+["Koding dan Kecerdasan Artifisial (pilihan)","Pengenalan Koding dan Blok Perintah|Algoritma dan Urutan Langkah|Kecerdasan Artifisial di Sekitar Kita","Pemrograman Visual (Variabel dan Perulangan)|Percabangan dan Logika|Cara Kerja KA dan Data","Proyek Aplikasi Sederhana|Etika dan Dampak KA|Pembelajaran Mesin Dasar"],
+["Projek Kokurikuler (Dimensi Profil Lulusan)","Keimanan dan Ketakwaan|Kewargaan|Penalaran Kritis|Kreativitas|Kolaborasi|Kemandirian|Kesehatan|Komunikasi|Gaya Hidup Berkelanjutan|Kearifan Lokal|Bhinneka Tunggal Ika|Bangunlah Jiwa dan Raganya","Keimanan dan Ketakwaan|Kewargaan|Penalaran Kritis|Kreativitas|Kolaborasi|Kemandirian|Kesehatan|Komunikasi|Suara Demokrasi|Berekayasa dan Berteknologi|Kewirausahaan|Gaya Hidup Berkelanjutan","Keimanan dan Ketakwaan|Kewargaan|Penalaran Kritis|Kreativitas|Kolaborasi|Kemandirian|Kesehatan|Komunikasi|Bangunlah Jiwa dan Raganya|Kearifan Lokal|Berekspresi dalam Seni dan Budaya|Kewirausahaan"],["Muatan Lokal (Bahasa Daerah dan Budaya)","Bahasa dan Aksara Daerah|Cerita Rakyat Daerah|Kuliner dan Kerajinan Lokal","Pantun dan Peribahasa Daerah|Upacara dan Tradisi Daerah|Potensi Daerah","Kearifan Lokal dan Lingkungan|Wirausaha Berbasis Potensi Daerah|Seni Pertunjukan Daerah"]];
+/* ===== Gaya visual: [nama, deskripsi prompt, kelas minimal (0-2), kelas maksimal] ===== */
+const GV=[["Kartun buku pelajaran","kartun semi-realistis gaya buku pelajaran SMP, proporsi wajar, garis rapi, warna natural cerah",0,1],["Kartun chibi","kartun chibi (super-deformed): tokoh berkepala besar bertubuh mungil dengan proporsi 2-3 kepala, mata besar berkilau, garis tebal bersih, warna pastel cerah, ekspresi lucu, tetap sopan dan sesuai remaja SMP",0,2],["Flat vector modern","flat vector modern, bentuk geometris sederhana, warna solid cerah tanpa gradasi",0,2],["Infografis modern","infografis edukatif modern, ikon flat, diagram rapi, palet 4-5 warna, hierarki informasi jelas",0,2],["Komik edukasi","gaya komik edukasi dengan outline tegas, ekspresi dinamis, balon kata sederhana, cocok untuk remaja",0,2],["Poster remaja dinamis","gaya poster remaja dinamis dengan tipografi tebal, blok warna kontras, bentuk geometris miring, kesan segar namun tetap rapi dan terbaca",0,2],["Watercolor lembut","ilustrasi cat air (watercolor) lembut dengan tekstur kertas, warna pastel hangat, garis tipis",0,2],["Papan tulis kapur","gaya papan tulis hijau tua dengan goresan kapur putih dan berwarna, tulisan tangan rapi, ikon kapur sederhana",0,2],["Isometrik modern","ilustrasi isometrik modern bersih dengan perspektif 30 derajat, warna solid dan bayangan lembut, cocok untuk menjelaskan sistem dan teknologi",0,2],["Peta dan ilustrasi sejarah","ilustrasi bergaya peta kuno dan lukisan sejarah dengan warna tanah hangat, detail ornamen, tekstur perkamen",0,2],["Semi-realistis ala ensiklopedia","ilustrasi semi-realistis ala ensiklopedia dengan detail akurat dan label rapi",0,2],["Sketsa jurnal ilmiah","sketsa jurnal ilmiah ala catatan lapangan: goresan pensil dan tinta, anotasi tulisan tangan kecil, kertas krem",1,2],["Line art teknis hitam-putih","line art hitam-putih bersih seperti diagram buku teks, garis konsisten",0,2],["Minimalis akademik","desain minimalis akademik: banyak ruang putih, tipografi bersih, ikon garis tipis, satu warna aksen",0,2]];
+/* gaya yang disarankan per mata pelajaran dan per kelas (jika tanpa mata pelajaran) */
+const GVR={"Pendidikan Pancasila":["Infografis modern","Flat vector modern","Poster remaja dinamis"],"Bahasa Indonesia":["Kartun buku pelajaran","Kartun chibi","Watercolor lembut","Komik edukasi"],"Matematika":["Minimalis akademik","Papan tulis kapur","Line art teknis hitam-putih"],"Ilmu Pengetahuan Alam (IPA)":["Semi-realistis ala ensiklopedia","Sketsa jurnal ilmiah","Isometrik modern"],"Ilmu Pengetahuan Sosial (IPS)":["Infografis modern","Peta dan ilustrasi sejarah","Flat vector modern"],"Bahasa Inggris":["Flat vector modern","Kartun chibi","Komik edukasi","Poster remaja dinamis"],"Informatika":["Isometrik modern","Flat vector modern","Infografis modern"],"Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)":["Komik edukasi","Kartun chibi","Poster remaja dinamis","Flat vector modern"],"Seni, Budaya, dan Prakarya: Seni (Musik, Rupa, Teater, Tari)":["Watercolor lembut","Poster remaja dinamis","Sketsa jurnal ilmiah"],"Seni, Budaya, dan Prakarya: Prakarya":["Line art teknis hitam-putih","Kartun buku pelajaran","Isometrik modern"],"Koding dan Kecerdasan Artifisial (pilihan)":["Isometrik modern","Flat vector modern","Komik edukasi"],"Projek Kokurikuler (Dimensi Profil Lulusan)":["Infografis modern","Poster remaja dinamis","Flat vector modern"]};
+GVR["Muatan Lokal (Bahasa Daerah dan Budaya)"]=["Watercolor lembut","Peta dan ilustrasi sejarah","Kartun buku pelajaran"];
+["Islam","Kristen","Katolik","Hindu","Buddha","Khonghucu"].forEach(a=>GVR[`Pendidikan Agama ${a} dan Budi Pekerti`]=["Watercolor lembut","Kartun buku pelajaran","Minimalis akademik"]);
+const GVD=[["Kartun buku pelajaran","Kartun chibi","Flat vector modern","Komik edukasi"],["Flat vector modern","Infografis modern","Kartun buku pelajaran"],["Infografis modern","Semi-realistis ala ensiklopedia","Minimalis akademik"]];
+/* ===== Pencarian dan daftar tema (menyesuaikan kelas: @kelasMin-kelasMax, 0=kelas 7, 2=kelas 9) ===== */
+const norm=s=>(s||"").toLowerCase(),mq=(q,h)=>norm(q).split(/\s+/).filter(Boolean).every(w=>norm(h).includes(w));
+const TMG=[["Tokoh dan Pahlawan (Pancasila, IPS, Bahasa Indonesia)","Pahlawan Nasional|Tokoh Proklamasi Kemerdekaan@1-2|Ir. Soekarno@1-2|Drs. Mohammad Hatta@1-2|R.A. Kartini|Ki Hajar Dewantara|Pangeran Diponegoro|Cut Nyak Dien|Jenderal Sudirman@1-2|Dewi Sartika|Bung Tomo@1-2|Kapitan Pattimura|Sultan Hasanuddin"],
+["Ilmuwan dan Penemu (IPA, Informatika)","B.J. Habibie@1-2|Albert Einstein@2|Marie Curie@1-2|Isaac Newton@1-2|Charles Darwin@2|Ibnu Sina|Nikola Tesla@2"],
+["Sains dan Alam (IPA)","Tata Surya dan Planet|Siklus Air@0-1|Ekosistem dan Rantai Makanan@0-1|Fotosintesis@0-1|Gempa Bumi dan Gunung Api|Energi Terbarukan@1-2|Pemanasan Global dan Perubahan Iklim@1-2|Sistem Organ Manusia@1-2|Keanekaragaman Hayati Indonesia@0-1|Gerak dan Gaya@1-2"],
+["Sejarah dan Sosial (IPS, Pancasila)","Proklamasi Kemerdekaan 17 Agustus 1945@1-2|Sumpah Pemuda@1-2|Hari Pahlawan 10 November|Kerajaan Majapahit@1|Kerajaan Sriwijaya@1|Jalur Rempah Nusantara@0-1|Perjuangan Melawan Penjajahan@1-2|Peta dan Kawasan ASEAN@2|Keragaman Masyarakat Indonesia@0"],
+["Budaya Indonesia (Seni dan Budaya, IPS, Pancasila)","Pakaian Adat Nusantara|Rumah Adat Indonesia|Tarian Daerah|Alat Musik Tradisional|Makanan Khas Nusantara|Permainan Tradisional|Batik Nusantara|Wayang|Bendera Merah Putih|Lambang Negara Garuda Pancasila"],
+["Teknologi dan Digital (Informatika, Koding dan KA)","Kecerdasan Artifisial (AI)@1-2|Keamanan Internet dan Data Pribadi|Media Sosial yang Bijak@0-1|Hoaks dan Literasi Digital@1-2|Robotika@1-2|Cara Kerja Internet@0-1|Algoritma dalam Kehidupan Sehari-hari@0-1"],
+["Remaja dan Karakter (Agama, Pancasila, PJOK)","Mengelola Emosi@0-1|Anti-Perundungan (Bullying) dan Empati|Kesehatan Mental Remaja@1-2|Perubahan Masa Pubertas@0-1|Menghargai Perbedaan|Integritas dan Kejujuran|Cita-Cita dan Perencanaan Masa Depan@1-2|Manajemen Waktu dan Belajar Efektif@0-1"],
+["Lingkungan dan Keberlanjutan (IPA, IPS, P5)","Daur Ulang Sampah|Hemat Energi dan Air|Pelestarian Hutan dan Mangrove|Mitigasi Bencana Alam|Hewan Langka Indonesia@0-1|Pertanian Berkelanjutan@1-2"],
+["Ekonomi dan Kewirausahaan (IPS, Prakarya, P5)","Wirausaha Remaja@1-2|Mengelola Uang Saku|Pasar dan Harga|Ekonomi Kreatif@1-2|Koperasi@0-1"],
+["Kesehatan dan Olahraga (PJOK)","Gizi Seimbang|Bahaya Narkoba, Merokok, dan Alkohol@1-2|Pertolongan Pertama (P3K)|Kebugaran Jasmani|Keselamatan Berlalu Lintas@0-1"],
+["Agama dan Toleransi (Pendidikan Agama, Pancasila)","Toleransi Antarumat Beragama|Hari Besar Keagamaan|Berbagi dan Tolong-Menolong|Gotong Royong dan Persatuan"]].map(([g,s])=>[g,s.split("|").map(x=>{const[n,r]=x.split("@"),[a,b]=r?(r.includes("-")?r.split("-").map(Number):[+r,+r]):[0,2];return[n,a,b]})]);
+function fillTm(){const I=$("#usia").selectedIndex,q="",v=$("#tm").value;let n=0;const h=TMG.map(([g,Ls])=>{const o=Ls.filter(([t,a,b])=>I>=a&&I<=b&&(!q||mq(q,g+" "+t)));n+=o.length;return o.length?`<optgroup label="${g}">`+o.map(([t])=>`<option value="${t}">${t}</option>`).join("")+"</optgroup>":""}).join("");$("#tm").innerHTML='<option value="">Pilih tema...</option>'+h+'<option value="__own">✏️ Ide Sendiri (ketik sendiri)</option>';if([...$("#tm").options].some(o=>o.value==v))$("#tm").value=v;$("#tmh").textContent=q?`${n} tema cocok`:`${n} tema untuk Kelas ${I+7}`}
+const own=()=>$("#mp").value?$("#tp").value:$("#tm").value;
+const keep=(sel,html)=>{const v=sel.value;sel.innerHTML=html;if([...sel.options].some(o=>o.value==v))sel.value=v};
+function fillMp(){const f=AGE[$("#usia").selectedIndex].f;keep($("#mp"),'<option value="">Mata pelajaran</option>'+DM.filter(r=>r[1+f]).map(r=>`<option>${r[0]}</option>`).join(""));fillTp()}
+function fillTp(){const f=AGE[$("#usia").selectedIndex].f,r=DM.find(r=>r[0]==$("#mp").value);$("#tpl").style.display=r?"":"none";$("#tml").style.display=r?"none":"";if(r){const Ls=r[1+f].split("|");keep($("#tp"),Ls.map(t=>`<option>${t}</option>`).join("")+'<option value="__own">✏️ Topik sendiri (ketik sendiri)</option>');$("#tph").textContent=`${Ls.length} topik untuk Kelas ${f+7}`}}
+function fillGy(){const i=$("#usia").selectedIndex,m=$("#mp").value,ok=GV.filter(g=>i>=g[2]&&i<=g[3]).map(g=>g[0]),rc=(GVR[m]||GVD[i]).filter(n=>ok.includes(n)),rs=ok.filter(n=>!rc.includes(n));$("#gv").innerHTML=rc.map(n=>`<option value="${n}">★ ${n} (disarankan)</option>`).concat(rs.map(n=>`<option value="${n}">${n}</option>`)).join("");$("#gv").selectedIndex=0}
+/* ===== Paket siap pakai: "kelas(0-2)|mapel|topik|kode aktivitas" ===== */
+const C={PG:"Pilihan Ganda",IS:"Isian Singkat",UR:"Uraian",MJ:"Menjodohkan",BS:"Benar atau Salah",BM:"Membaca dan Menjawab",AU:"Analisis Unsur Teks",MT:"Menulis Teks",KI:"Kosakata dan Istilah Kunci",EV:"Vocabulary and Grammar",DL:"Dialog dan Percakapan",CK:"Cari Kata",TS:"Teka-Teki Silang",SC:"Soal Cerita Matematika",AL:"Aljabar dan Persamaan",GE:"Geometri",DD:"Membaca Diagram dan Data",KG:"Koordinat dan Grafik",PS:"Perbandingan, Skala, dan Persen",PB:"Pola Bilangan dan Barisan",ML:"Melabeli Gambar",PR:"Praktikum dan Percobaan",DA:"Diagram Alur dan Siklus",PK:"Peta Konsep",PT:"Peta dan Letak Wilayah",LP:"Linimasa Peristiwa",SK:"Studi Kasus",TK:"Tabel Klasifikasi",TP:"Profil Tokoh",TL:"Teka-Teki Logika",LB:"Labirin",AF:"Algoritma dan Flowchart",DB:"Debugging Algoritma",SN:"Sandi dan Kriptografi",SD:"Sketsa dan Desain",PO:"Poster dan Infografis",AP:"Apresiasi Karya Seni",NR:"Notasi dan Ritme",MO:"Mewarnai Ornamen",PW:"Prakarya dan Rencana Kerja",ND:"Naskah Drama",RF:"Refleksi Diri",PY:"Proyek Kelompok",DK:"Pro dan Kontra",JB:"Jurnal Belajar",RB:"Penilaian Diri dan Rubrik"};
+const SUBJ={AI:"Pendidikan Agama Islam dan Budi Pekerti",KR:"Pendidikan Agama Kristen dan Budi Pekerti",KA:"Pendidikan Agama Katolik dan Budi Pekerti",HN:"Pendidikan Agama Hindu dan Budi Pekerti",BD:"Pendidikan Agama Buddha dan Budi Pekerti",KH:"Pendidikan Agama Khonghucu dan Budi Pekerti",PP:"Pendidikan Pancasila",BI:"Bahasa Indonesia",MTK:"Matematika",IPA:"Ilmu Pengetahuan Alam (IPA)",IPS:"Ilmu Pengetahuan Sosial (IPS)",ENG:"Bahasa Inggris",INF:"Informatika",PJ:"Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",SENI:"Seni, Budaya, dan Prakarya: Seni (Musik, Rupa, Teater, Tari)",PRAK:"Seni, Budaya, dan Prakarya: Prakarya",KODA:"Koding dan Kecerdasan Artifisial (pilihan)",P5:"Projek Kokurikuler (Dimensi Profil Lulusan)",ML:"Muatan Lokal (Bahasa Daerah dan Budaya)","~":"~"};
+const SH={"Pendidikan Agama Islam dan Budi Pekerti":"Agama Islam","Pendidikan Agama Kristen dan Budi Pekerti":"Agama Kristen","Pendidikan Agama Katolik dan Budi Pekerti":"Agama Katolik","Pendidikan Agama Hindu dan Budi Pekerti":"Agama Hindu","Pendidikan Agama Buddha dan Budi Pekerti":"Agama Buddha","Pendidikan Agama Khonghucu dan Budi Pekerti":"Agama Khonghucu","Ilmu Pengetahuan Alam (IPA)":"IPA","Ilmu Pengetahuan Sosial (IPS)":"IPS","Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)":"PJOK","Seni, Budaya, dan Prakarya: Seni (Musik, Rupa, Teater, Tari)":"Seni Budaya","Seni, Budaya, dan Prakarya: Prakarya":"Prakarya","Koding dan Kecerdasan Artifisial (pilihan)":"Koding dan KA","Projek Kokurikuler (Dimensi Profil Lulusan)":"Kokurikuler","Muatan Lokal (Bahasa Daerah dan Budaya)":"Muatan Lokal","~":"Tema umum"};
+
+const PRE=`0|AI|Iman kepada Allah dan Asmaul Husna|PG IS BM RF
+0|AI|Akhlak Terpuji dan Tercela|BS SK DK RF
+0|AI|Salat dan Thaharah|DA IS PG JB
+0|KR|Allah Pencipta dan Pemelihara|BM IS UR RF
+0|KA|Allah Bapa Pencipta|BM IS UR RF
+0|HN|Tri Hita Karana|PK BM UR RF
+0|BD|Tiratana (Tiga Permata)|BM IS UR RF
+0|KH|Wu Chang (Lima Kebajikan)|BM IS UR RF
+0|PP|Sejarah Perumusan Pancasila|LP BM PG UR RF
+0|PP|Keragaman Suku, Agama, dan Budaya|BS SK PK DK
+0|PP|Norma dan Aturan dalam Masyarakat|TK SK BS RF
+0|BI|Teks Deskripsi|BM AU MT KI PG
+0|BI|Teks Prosedur|BM DA MT IS PG
+0|BI|Puisi (Diksi dan Majas)|AU MT KI TS
+0|BI|Fabel dan Legenda|BM AU ND UR
+0|MTK|Bilangan Bulat dan Pecahan|SC PB IS UR
+0|MTK|Bentuk Aljabar|AL SC PB PG
+0|MTK|Persamaan dan Pertidaksamaan Linear Satu Variabel|AL SC UR TL
+0|MTK|Perbandingan Senilai dan Berbalik Nilai|PS SC DD PG
+0|MTK|Garis dan Sudut|GE PG UR TL
+0|MTK|Penyajian Data (Statistika)|DD SC PG UR
+0|IPA|Klasifikasi Makhluk Hidup|ML TK PK PG CK
+0|IPA|Pengukuran dan Besaran|PR IS PG SC
+0|IPA|Suhu, Kalor, dan Pemuaian|PR DD PG SC
+0|IPA|Ekosistem dan Interaksi Makhluk Hidup|DA PK SK PG
+0|IPA|Zat dan Karakteristiknya|TK PR PG BS
+0|IPS|Letak Geografis dan Kondisi Alam Indonesia|PT TK PG SK
+0|IPS|Interaksi Sosial dan Lembaga Sosial|SK PK BS UR
+0|IPS|Kegiatan Ekonomi dan Pelaku Ekonomi|DA TK SK PG
+0|IPS|Sejarah Masa Praaksara|LP BM PG TS
+0|ENG|Introducing Myself and Others|EV DL BM MJ
+0|ENG|Describing People, Animals, and Things|EV MT BM CK
+0|ENG|Daily Activities (Simple Present)|EV DL IS PG
+0|INF|Berpikir Komputasional (Dekomposisi, Pola, Abstraksi)|AF TL PB DB
+0|INF|Sistem Komputer (Perangkat Keras dan Lunak)|ML TK MJ PG
+0|INF|Keamanan dan Etika Digital|SN BS SK PG
+0|PJ|Kebugaran Jasmani|TK DD RF PG
+0|PJ|Pola Hidup Sehat dan Gizi Seimbang|TK DD PO RF
+0|SENI|Unsur Musik dan Notasi|NR AP IS MJ
+0|SENI|Seni Rupa Dua Dimensi (Ilustrasi)|SD AP MO PO
+0|SENI|Seni Batik dan Ornamen Nusantara|MO AP SD KI
+0|PRAK|Kerajinan Bahan Alam|PW SD PO RB
+0|KODA|Algoritma dan Urutan Langkah|AF DB LB TL
+0|P5|Gaya Hidup Berkelanjutan|SK PY PO RF
+0|~|R.A. Kartini|TP BM UR RF
+0|~|Ki Hajar Dewantara|TP BM UR RF
+0|~|Hari Pahlawan 10 November|LP BM PG DK
+0|~|Pakaian Adat Nusantara|TK PK SD KI
+1|AI|Iman kepada Malaikat dan Kitab Allah|PG BM IS RF
+1|AI|Puasa dan Zakat|PG BS SK RF
+1|AI|Dakwah Rasulullah SAW|LP BM UR RF
+1|PP|Pancasila sebagai Ideologi dan Dasar Negara|PG MJ PK UR
+1|PP|Hak Asasi Manusia (HAM)|BS SK DK UR
+1|PP|Bela Negara|BM SK PO RF
+1|BI|Teks Berita|BM AU MT PG
+1|BI|Teks Eksposisi|BM AU MT DK
+1|BI|Teks Ulasan|BM AU MT UR
+1|BI|Teks Drama|ND AU BM UR
+1|BI|Teks Iklan dan Slogan|PO AU DK KI
+1|MTK|Pola Bilangan|PB SC PG UR TL
+1|MTK|Koordinat Kartesius dan Fungsi|KG PG UR DD
+1|MTK|Persamaan Garis Lurus|KG AL SC UR
+1|MTK|Sistem Persamaan Linear Dua Variabel|AL SC UR PG TL
+1|MTK|Teorema Pythagoras|GE SC PG UR
+1|MTK|Lingkaran|GE SC PG ML
+1|MTK|Bangun Ruang Sisi Datar|GE ML SC PG
+1|IPA|Gerak dan Gaya|PR DD SC PG
+1|IPA|Usaha dan Pesawat Sederhana|PR SC ML PG
+1|IPA|Getaran, Gelombang, dan Bunyi|PR DD PG UR
+1|IPA|Cahaya dan Alat Optik|ML PR PG SC
+1|IPA|Sistem Pencernaan Manusia|ML DA TK PG
+1|IPA|Sistem Peredaran Darah dan Pernapasan|ML DA PK PG
+1|IPA|Struktur Tumbuhan dan Fotosintesis|ML PR DA PG
+1|IPS|Kerajaan Hindu-Buddha di Nusantara|LP PT PG TK
+1|IPS|Kerajaan Islam di Nusantara|LP PT BM PG
+1|IPS|Kedatangan Bangsa Eropa dan Kolonialisme|LP SK PG UR
+1|IPS|Perdagangan, Pasar, dan Harga|DD SC PG SK
+1|IPS|Dinamika Penduduk|DD PS PG SK
+1|ENG|Past Experiences (Simple Past)|EV DL BM MT
+1|ENG|Narrative Text (Legends and Fables)|BM EV MT TS
+1|ENG|Procedure Text|BM DA EV IS
+1|ENG|Giving Directions and Instructions|DL PT EV PG
+1|INF|Jaringan Komputer dan Internet|ML DA TK PG
+1|INF|Algoritma dan Pemrograman Dasar|AF DB TL PB
+1|INF|Analisis Data|DD TK SK PG
+1|INF|Kecerdasan Artifisial dan Dampaknya|SK DK TK PG
+1|PJ|Permainan Bola Besar (Servis, Passing, Dribble)|DA TK PG RF
+1|PJ|Kesehatan Reproduksi Remaja|BS SK PG RF
+1|PJ|Pertolongan Pertama pada Cedera|DA BS PG RF
+1|SENI|Musik Tradisional Nusantara|AP KI NR PG
+1|SENI|Seni Rupa Tiga Dimensi dan Kriya|SD PW AP PO
+1|SENI|Teater Tradisional|AP ND KI RF
+1|PRAK|Rekayasa Alat Sederhana|SD PW PY RB
+1|KODA|Percabangan dan Logika|AF DB TL LB
+1|P5|Suara Demokrasi|SK DK PY RF
+1|~|Ir. Soekarno|TP BM UR RF
+1|~|Drs. Mohammad Hatta|TP BM UR RF
+1|~|Proklamasi Kemerdekaan 17 Agustus 1945|LP BM PG UR
+1|~|Hoaks dan Literasi Digital|SK BS DK PO
+1|~|Mengelola Emosi|BM SK JB RF
+2|AI|Iman kepada Rasul, Hari Akhir, Qada dan Qadar|PG BM UR RF
+2|AI|Sejarah Peradaban Islam|LP BM SK UR
+2|PP|Sistem Pemerintahan Indonesia|DA TK PG UR
+2|PP|Pemilu dan Demokrasi|DA SK DK PG
+2|PP|Pancasila sebagai Ideologi Terbuka|BM PK UR DK
+2|BI|Teks Argumentasi|BM AU MT DK
+2|BI|Pidato Persuasif|AU MT DK RB
+2|BI|Teks Eksplanasi|BM DA AU MT
+2|BI|Cerpen dan Unsur Intrinsik|BM AU MT UR
+2|BI|Resensi Buku|AU MT KI RB
+2|MTK|Bilangan Berpangkat dan Bentuk Akar|AL SC PB PG
+2|MTK|Transformasi Geometri|KG GE PG UR
+2|MTK|Kekongruenan dan Kesebangunan|GE SC PG UR
+2|MTK|Bangun Ruang Sisi Lengkung|GE SC PG ML
+2|MTK|Fungsi dan Persamaan Kuadrat|AL KG SC PG UR
+2|MTK|Statistika dan Peluang|DD SC PG UR
+2|IPA|Kelistrikan dan Rangkaian Listrik|PR SC ML PG
+2|IPA|Kemagnetan dan Induksi Elektromagnetik|PR ML PG UR
+2|IPA|Pewarisan Sifat (Genetika)|PK SC TK PG
+2|IPA|Sistem Reproduksi Manusia|ML DA TK PG
+2|IPA|Bioteknologi|SK TK DK PG
+2|IPA|Pemanasan Global dan Perubahan Iklim|DD SK DK PO
+2|IPA|Bumi dan Antariksa|ML DA PG UR
+2|IPS|Pergerakan Nasional Indonesia|LP SK PG UR
+2|IPS|Proklamasi dan Revolusi Kemerdekaan|LP BM PG UR
+2|IPS|Perdagangan Internasional|DD PT SK PG
+2|IPS|Globalisasi dan Dampaknya|SK DK PK UR
+2|IPS|Kerja Sama Antarnegara dan ASEAN|PT TK PG SK
+2|ENG|Recount Text|BM EV MT DL
+2|ENG|News Item|BM EV MT PG
+2|ENG|Expressing Opinions and Arguments|DL EV MT DK
+2|ENG|Future Plans (Will and Be Going To)|EV DL IS PG
+2|ENG|Reading Advertisements and Brochures|BM EV PO PG
+2|INF|Algoritma dan Pemrograman (Percabangan dan Perulangan)|AF DB TL PB
+2|INF|Pengolahan dan Visualisasi Data|DD TK SK PG
+2|INF|Keamanan Siber dan Privasi|SN SK BS DK
+2|INF|Proyek Praktika Lintas Bidang|PY SD RB RF
+2|PJ|Strategi Permainan Bola Besar|DA TK PG RF
+2|PJ|Kebugaran dan Program Latihan|DD TK PG RF
+2|PJ|Bahaya Narkoba, Merokok, dan Alkohol|BS SK DK PO
+2|SENI|Musik Ansambel dan Aransemen|NR AP PG RF
+2|SENI|Drama dan Pementasan|ND AP PY RB
+2|SENI|Pameran dan Apresiasi Karya|AP SD PO RB
+2|PRAK|Kerajinan dan Produk Kreatif|SD PW PO RB
+2|KODA|Etika dan Dampak KA|SK DK TK RF
+2|KODA|Proyek Aplikasi Sederhana|AF DB PY RB
+2|P5|Kewirausahaan|SK PW PO RF
+2|~|B.J. Habibie|TP BM UR RF
+2|~|Albert Einstein|TP BM UR RF
+2|~|Sumpah Pemuda|LP BM PG DK
+2|~|Cita-Cita dan Perencanaan Masa Depan|SK JB RF PY
+2|~|Anti-Perundungan (Bullying) dan Empati|SK DK PO RF
+2|~|Mitigasi Bencana Alam|DA SK PO PG
+0|BI|Fabel dan Legenda|BM ND PO JB|CH
+0|BI|Teks Narasi (Cerita Fantasi)|BM AU MT SD JB|CH
+0|IPA|Klasifikasi Makhluk Hidup|ML TK PK CK JB|CH
+0|IPA|Ekosistem dan Interaksi Makhluk Hidup|DA PK PO JB|CH
+0|MTK|Bilangan Bulat dan Pecahan|SC PB TL IS JB|CH
+0|ENG|Introducing Myself and Others|EV DL PO MJ|CH
+0|IPS|Interaksi Sosial dan Lembaga Sosial|SK PK ND RF|CH
+0|PP|Keragaman Suku, Agama, dan Budaya|PK PO ND RF|CH
+0|PJ|Pola Hidup Sehat dan Gizi Seimbang|TK PO SD RF|CH
+0|AI|Akhlak Terpuji dan Tercela|BS SK ND RF|CH
+0|P5|Bhinneka Tunggal Ika|SK PY PO RF|CH
+0|INF|Berpikir Komputasional (Dekomposisi, Pola, Abstraksi)|AF TL PB DB JB|CH
+0|~|Permainan Tradisional|TK PK SD KI|CH
+0|~|Anti-Perundungan (Bullying) dan Empati|SK DK ND RF|CH
+1|BI|Teks Drama|ND AU BM RF|CH
+1|BI|Teks Berita|BM AU MT PO|CH
+1|IPA|Sistem Pencernaan Manusia|ML DA PK JB|CH
+1|IPA|Struktur Tumbuhan dan Fotosintesis|ML DA PR JB|CH
+1|MTK|Pola Bilangan|PB SC TL JB|CH
+1|MTK|Teorema Pythagoras|GE SC TL JB|CH
+1|ENG|Narrative Text (Legends and Fables)|BM EV ND MT|CH
+1|ENG|Past Experiences (Simple Past)|EV DL MT JB|CH
+1|IPS|Kerajaan Hindu-Buddha di Nusantara|LP PK ND JB|CH
+1|IPS|Kedatangan Bangsa Eropa dan Kolonialisme|LP SK PK RF|CH
+1|PP|Bela Negara|SK PO ND RF|CH
+1|INF|Kecerdasan Artifisial dan Dampaknya|SK PK PO RF|CH
+1|PJ|Pertolongan Pertama pada Cedera|DA TK PO RF|CH
+1|SENI|Tari Kreasi|AP SD PO RF|CH
+1|~|Mengelola Emosi|SK PK JB RF|CH
+1|~|R.A. Kartini|TP BM PO RF|CH
+2|BI|Cerpen dan Unsur Intrinsik|BM AU MT ND|CH
+2|BI|Pidato Persuasif|AU MT PO RF|CH
+2|IPA|Pewarisan Sifat (Genetika)|PK SC TK JB|CH
+2|IPA|Pemanasan Global dan Perubahan Iklim|DA SK PO JB|CH
+2|MTK|Statistika dan Peluang|DD SC TL JB|CH
+2|ENG|Recount Text|BM EV MT JB|CH
+2|ENG|Environmental Issues|BM EV PO DK|CH
+2|IPS|Pergerakan Nasional Indonesia|LP PK ND RF|CH
+2|PP|Pemilu dan Demokrasi|DA PK DK PO|CH
+2|INF|Keamanan Siber dan Privasi|SN SK PO RF|CH
+2|SENI|Drama dan Pementasan|ND AP PO RF|CH
+2|P5|Berekspresi dalam Seni dan Budaya|SD PY PO RF|CH
+2|KODA|Etika dan Dampak KA|SK PK PO RF|CH
+2|~|Sumpah Pemuda|LP BM PK RF|CH
+2|~|Cita-Cita dan Perencanaan Masa Depan|SK JB PO RF|CH
+2|~|Kesehatan Mental Remaja|SK PK JB RF|CH
+0|AI|Iman kepada Allah dan Asmaul Husna|BM PK SK RF|PM
+0|PP|UUD NRI Tahun 1945|BM TK SK RF|PM
+0|PP|Sejarah Perumusan Pancasila|LP PK SK JB|PM
+0|BI|Teks Deskripsi|BM AU MT RF|PM
+0|BI|Teks Laporan Hasil Observasi|BM TK MT RF|PM
+0|MTK|Persamaan dan Pertidaksamaan Linear Satu Variabel|PK AL SC RF|PM
+0|MTK|Segitiga dan Segiempat|ML GE SC RF|PM
+0|MTK|Penyajian Data (Statistika)|DD SC SK RF|PM
+0|IPA|Zat dan Karakteristiknya|TK PR SK RF|PM
+0|IPA|Klasifikasi Makhluk Hidup|ML TK SK RF|PM
+0|IPA|Ekosistem dan Interaksi Makhluk Hidup|DA PK PY RF|PM
+0|IPS|Letak Geografis dan Kondisi Alam Indonesia|PT TK SK RF|PM
+0|IPS|Kegiatan Ekonomi dan Pelaku Ekonomi|DA DD SK RF|PM
+0|ENG|Describing People, Animals, and Things|EV BM MT RF|PM
+0|ENG|Daily Activities (Simple Present)|EV DL MT JB|PM
+0|INF|Berpikir Komputasional (Dekomposisi, Pola, Abstraksi)|PK AF DB RF|PM
+0|INF|Keamanan dan Etika Digital|BM SK DK RF|PM
+0|PJ|Kebugaran Jasmani|TK DD PY RF|PM
+0|SENI|Seni Batik dan Ornamen Nusantara|AP MO SD RF|PM
+0|PRAK|Kerajinan Bahan Alam|TK PW SD RB|PM
+0|KODA|Algoritma dan Urutan Langkah|PK AF DB RF|PM
+1|AI|Puasa dan Zakat|BM SK PY RF|PM
+1|PP|Hak Asasi Manusia (HAM)|BM SK DK RF|PM
+1|PP|Persatuan dan Keberagaman|PK SK PY RF|PM
+1|BI|Teks Eksposisi|BM AU MT RF|PM
+1|BI|Teks Ulasan|BM AU MT RF|PM
+1|MTK|Sistem Persamaan Linear Dua Variabel|PK AL SC RF|PM
+1|MTK|Teorema Pythagoras|ML GE SC RF|PM
+1|MTK|Lingkaran|PK GE SC RF|PM
+1|IPA|Gerak dan Gaya|PK PR SC RF|PM
+1|IPA|Cahaya dan Alat Optik|ML PR SK RF|PM
+1|IPA|Sistem Peredaran Darah dan Pernapasan|ML DA SK RF|PM
+1|IPS|Kerajaan Islam di Nusantara|LP PK SK RF|PM
+1|IPS|Perdagangan, Pasar, dan Harga|DA DD SK RF|PM
+1|ENG|Procedure Text|BM EV MT RF|PM
+1|ENG|Giving Directions and Instructions|DL PT EV RF|PM
+1|INF|Jaringan Komputer dan Internet|ML DA SK RF|PM
+1|INF|Analisis Data|DD TK SK RF|PM
+1|PJ|Kesehatan Reproduksi Remaja|BM SK DK RF|PM
+1|SENI|Musik Tradisional Nusantara|AP NR SD RF|PM
+1|PRAK|Rekayasa Alat Sederhana|TK PW SD RB|PM
+1|KODA|Percabangan dan Logika|PK AF DB RF|PM
+2|AI|Sejarah Peradaban Islam|LP PK SK RF|PM
+2|PP|Sistem Pemerintahan Indonesia|DA PK SK RF|PM
+2|PP|Hubungan Internasional dan Politik Luar Negeri|BM SK DK RF|PM
+2|BI|Teks Argumentasi|BM AU MT RF|PM
+2|BI|Cerpen dan Unsur Intrinsik|BM AU MT RF|PM
+2|MTK|Fungsi dan Persamaan Kuadrat|PK AL SC RF|PM
+2|MTK|Bangun Ruang Sisi Lengkung|ML GE SC RF|PM
+2|MTK|Statistika dan Peluang|DD SC SK RF|PM
+2|IPA|Kelistrikan dan Rangkaian Listrik|PK PR SC RF|PM
+2|IPA|Pewarisan Sifat (Genetika)|PK TK SC RF|PM
+2|IPA|Pemanasan Global dan Perubahan Iklim|DA DD SK RF|PM
+2|IPS|Proklamasi dan Revolusi Kemerdekaan|LP PK SK RF|PM
+2|IPS|Globalisasi dan Dampaknya|PK SK DK RF|PM
+2|ENG|Expressing Opinions and Arguments|BM EV DL RF|PM
+2|ENG|News Item|BM EV MT RF|PM
+2|INF|Algoritma dan Pemrograman (Percabangan dan Perulangan)|PK AF DB RF|PM
+2|INF|Keamanan Siber dan Privasi|BM SK PO RF|PM
+2|PJ|Kebugaran dan Program Latihan|TK DD PY RF|PM
+2|SENI|Drama dan Pementasan|AP ND PY RF|PM
+2|PRAK|Kerajinan dan Produk Kreatif|TK PW PO RB|PM
+2|KODA|Etika dan Dampak KA|BM SK DK RF|PM
+0|P5|Keimanan dan Ketakwaan|BM SK RF JB
+0|P5|Kewargaan|SK DK PO RF
+0|P5|Penalaran Kritis|TL SK DK RB
+0|P5|Kreativitas|SD PO PY RF
+0|P5|Kolaborasi|PY PW RB RF
+0|P5|Kemandirian|JB RF PW RB
+0|P5|Kesehatan|TK SK PO RF
+0|P5|Komunikasi|DL MT DK RB
+1|P5|Keimanan dan Ketakwaan|BM SK RF JB
+1|P5|Kewargaan|SK DK PO RF
+1|P5|Penalaran Kritis|TL SK DK RB
+1|P5|Kreativitas|SD PO PY RF
+1|P5|Kolaborasi|PY PW RB RF
+1|P5|Kemandirian|JB RF PW RB
+1|P5|Kesehatan|TK SK PO RF
+1|P5|Komunikasi|DL MT DK RB
+2|P5|Keimanan dan Ketakwaan|BM SK RF JB
+2|P5|Kewargaan|SK DK PO RF
+2|P5|Penalaran Kritis|TL SK DK RB
+2|P5|Kreativitas|SD PO PY RF
+2|P5|Kolaborasi|PY PW RB RF
+2|P5|Kemandirian|JB RF PW RB
+2|P5|Kesehatan|TK SK PO RF
+2|P5|Komunikasi|DL MT DK RB
+0|ML|Cerita Rakyat Daerah|BM AU ND RF
+0|ML|Kuliner dan Kerajinan Lokal|TK SD PO RF
+1|ML|Pantun dan Peribahasa Daerah|KI AU MT RF
+1|ML|Upacara dan Tradisi Daerah|BM TK PO RF
+2|ML|Kearifan Lokal dan Lingkungan|SK PK PY RF
+2|ML|Wirausaha Berbasis Potensi Daerah|SK PW PO RB`.split("\n").map(l=>{const[k,s,t,a,st]=l.split("|");return[+k,SUBJ[s],t,a.split(" ").map(x=>C[x]),st=="CH"?"Kartun chibi":st=="PM"?"Pembelajaran Mendalam":""]});
+function preList(){const q=$("#prq").value,v=$("#pre").value;let n=0;const h=[0,1,2].map(k=>{const sj=[...new Set(PRE.filter(p=>p[0]==k).map(p=>p[1]))];return sj.map(s=>{const o=PRE.map((p,i)=>[p,i]).filter(([p])=>p[0]==k&&p[1]==s&&(!q||mq(q,`kelas ${k+7} smp ${SH[s]||s} ${s} ${p[2]} ${p[3].join(" ")} ${p[4]}`)));n+=o.length;return o.length?`<optgroup label="Kelas ${k+7} SMP · ${SH[s]||s}">`+o.map(([p,i])=>`<option value="${i}">${p[2]} · ${p[3].length} halaman${p[4]?" · "+p[4]:""}</option>`).join("")+"</optgroup>":""}).join("")}).join("");$("#pre").innerHTML='<option value="">Pilih paket siap pakai...</option>'+h;$("#pre").size=q?Math.min(9,n+1):1;if([...$("#pre").options].some(o=>o.value==v))$("#pre").value=v;$("#prh").textContent=q?`${n} dari ${PRE.length} paket cocok`:`${PRE.length} paket tersedia`}
+function pre(){preList();
+$("#pre").onchange=()=>{const v=$("#pre").value;if(v==="")return;const p=PRE[+v];$("#prq").value="";$("#usia").selectedIndex=p[0];fillMp();fillTm();if(p[1]=="~"){$("#mp").value="";fillTp();$("#tm").value=p[2]}else{$("#mp").value=p[1];fillTp();$("#tp").value=p[2]}fillGy();if(p[4]&&[...$("#gv").options].some(o=>o.value==p[4]))$("#gv").value=p[4];renderAkt();$$(".ak").forEach(c=>c.checked=p[3].some(n=>c.value.split(" (")[0]==n));$("#akl").checked=false;$("#bd").value="y";$("#jml").value=p[3].length;$("#kunci").checked=true;$("#gy").value="b";preList();$("#pre").value=v;document.dispatchEvent(new Event("input"))}}
+/* ===== Generator kode ===== */
+const rnd=n=>Math.floor(Math.random()*n);let GK="",GM="";
+const wrapSvg=(w,h,b)=>`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" font-family="Nunito,Arial,sans-serif"><style>.kj{display:none}</style><rect width="${w}" height="${h}" fill="#fff"/>${b}</svg>`;
+function maze(n){const w=Array.from({length:n},()=>Array.from({length:n},()=>[1,1,1,1])),v=Array.from({length:n},()=>Array(n).fill(0)),par={},st=[[0,0]],D=[[0,-1,0,2],[1,0,1,3],[0,1,2,0],[-1,0,3,1]];v[0][0]=1;
+while(st.length){const[x,y]=st[st.length-1],o=D.filter(d=>{const a=x+d[0],b=y+d[1];return a>=0&&b>=0&&a<n&&b<n&&!v[b][a]});if(!o.length){st.pop();continue}const d=o[rnd(o.length)],a=x+d[0],b=y+d[1];w[y][x][d[2]]=0;w[b][a][d[3]]=0;v[b][a]=1;par[a+","+b]=[x,y];st.push([a,b])}
+const c=Math.min(40,Math.floor(560/n)),m=28,S=n*c+2*m;let p="";
+for(let y=0;y<n;y++)for(let x=0;x<n;x++){const X=m+x*c,Y=m+y*c,q=w[y][x];if(q[0]&&!(x==0&&y==0))p+=`M${X} ${Y}h${c}`;if(q[3])p+=`M${X} ${Y}v${c}`;if(y==n-1&&q[2]&&x<n-1)p+=`M${X} ${Y+c}h${c}`;if(x==n-1&&q[1])p+=`M${X+c} ${Y}v${c}`}
+let k=[n-1,n-1],pts=[];while(k){pts.push(`${m+k[0]*c+c/2},${m+k[1]*c+c/2}`);k=par[k[0]+","+k[1]]}
+return wrapSvg(S,S,`<path d="${p}" stroke="#000" stroke-width="4" stroke-linecap="round" fill="none"/><text x="${m}" y="${m-8}" font-size="15" font-weight="700">MULAI</text><text x="${S-m}" y="${S-8}" font-size="15" font-weight="700" text-anchor="end">SELESAI</text><polyline class="kj" points="${pts.join(" ")}" stroke="#d93a3a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>`)}
+function ws(L){const W=L.map(x=>x[0]),n=Math.max(parseInt(AGE[$("#usia").selectedIndex].gr),...W.map(x=>x.length)),g=Array.from({length:n},()=>Array(n).fill("")),ok=[],bad=[],hl=[];
+W.forEach(a=>{let done=0;for(let t=0;t<300&&!done;t++){const d=rnd(2)?[1,0]:[0,1],x=rnd(n),y=rnd(n);if(x+d[0]*(a.length-1)>=n||y+d[1]*(a.length-1)>=n)continue;let f=1;for(let i=0;i<a.length;i++){const c=g[y+d[1]*i][x+d[0]*i];if(c&&c!=a[i])f=0}if(f){for(let i=0;i<a.length;i++)g[y+d[1]*i][x+d[0]*i]=a[i];ok.push(a);hl.push([x,y,d,a.length]);done=1}}if(!done)bad.push(a)});
+const A="ABCDEFGHIJKLMNOPRSTUW";for(let y=0;y<n;y++)for(let x=0;x<n;x++)if(!g[y][x])g[y][x]=A[rnd(A.length)];
+GM=bad.length?"Tidak muat di kisi: "+bad.join(", "):"";const c=34,m=16,gh=n*c+2*m,cols=3,rows=Math.ceil(ok.length/cols),H=gh+rows*26+24;let b=`<rect x="${m}" y="${m}" width="${n*c}" height="${n*c}" fill="none" stroke="#000" stroke-width="3"/>`;
+hl.forEach(([x,y,d,l])=>b+=`<rect class="kj" x="${m+x*c+3}" y="${m+y*c+3}" width="${d[0]?l*c-6:c-6}" height="${d[1]?l*c-6:c-6}" rx="14" fill="#ffd23f" opacity=".8"/>`);
+for(let y=0;y<n;y++)for(let x=0;x<n;x++)b+=`<text x="${m+x*c+c/2}" y="${m+y*c+c/2+7}" font-size="21" font-weight="700" text-anchor="middle">${g[y][x]}</text>`;
+ok.forEach((a,i)=>b+=`<text x="${m+(i%cols)*(n*c/cols)}" y="${gh+20+Math.floor(i/cols)*26}" font-size="17" font-weight="700">☐ ${a}</text>`);return wrapSvg(n*c+2*m,H,b)}
+function cw(L){const G=new Map,k=(x,y)=>x+","+y,pl=[],bad=[];L=L.filter(x=>x[0].length>1).sort((a,b)=>b[0].length-a[0].length);
+const can=(w,x,y,h)=>{for(let i=0;i<w.length;i++){const X=x+(h?i:0),Y=y+(h?0:i),c=G.get(k(X,Y));if(c&&c!=w[i])return 0;if(!c&&(G.has(k(X+(h?0:1),Y+(h?1:0)))||G.has(k(X-(h?0:1),Y-(h?1:0)))))return 0}return!(G.has(k(x-(h?1:0),y-(h?0:1)))||G.has(k(x+(h?w.length:0),y+(h?0:w.length))))};
+const find=w=>{for(const p of pl)for(let i=0;i<p.w.length;i++)for(let j=0;j<w.length;j++)if(p.w[i]==w[j]){const h=!p.h,x=p.x+(p.h?i:0)-(h?j:0),y=p.y+(p.h?0:i)-(h?0:j);if(can(w,x,y,h))return[x,y,h]}};
+L.forEach(([w,c],i)=>{const r=i?find(w):[0,0,true];if(!r){bad.push(w);return}const[x,y,h]=r;for(let j=0;j<w.length;j++)G.set(k(x+(h?j:0),y+(h?0:j)),w[j]);pl.push({w,c,x,y,h})});
+GM=bad.length?"Tidak bisa disilangkan: "+bad.join(", ")+" (tambah kata yang berbagi huruf)":"";if(!pl.length)return"";
+const xs=[...G.keys()].map(s=>s.split(",").map(Number)),x0=Math.min(...xs.map(a=>a[0])),y0=Math.min(...xs.map(a=>a[1])),x1=Math.max(...xs.map(a=>a[0])),y1=Math.max(...xs.map(a=>a[1])),c=36,m=14;
+const od=[...pl].sort((a,b)=>a.y-b.y||a.x-b.x),num={};let N=0;od.forEach(p=>{const q=k(p.x,p.y);if(!num[q])num[q]=++N;p.n=num[q]});
+let b="";for(const[q,ch]of G){const[x,y]=q.split(",").map(Number),X=m+(x-x0)*c,Y=m+(y-y0)*c;b+=`<rect x="${X}" y="${Y}" width="${c}" height="${c}" fill="#fff" stroke="#000" stroke-width="2.5"/>`;if(num[q])b+=`<text x="${X+3}" y="${Y+12}" font-size="11" font-weight="700">${num[q]}</text>`;b+=`<text class="kj" x="${X+c/2}" y="${Y+c/2+8}" font-size="22" font-weight="700" text-anchor="middle" fill="#d93a3a">${ch}</text>`}
+const gh=(y1-y0+1)*c+2*m,W=Math.max((x1-x0+1)*c+2*m,380);let Y=gh+8;
+for(const[t,h]of[["Mendatar",true],["Menurun",false]]){const a=od.filter(p=>p.h==h);if(!a.length)continue;b+=`<text x="${m}" y="${Y+14}" font-size="16" font-weight="700">${t}</text>`;Y+=24;a.forEach(p=>{b+=`<text x="${m}" y="${Y+14}" font-size="15">${p.n}. ${(p.c||"(tanpa petunjuk)").replace(/&/g,"&amp;").replace(/</g,"&lt;")}</text>`;Y+=22});Y+=8}
+return wrapSvg(W,Y+8,b)}
+function cs(L,k){const c=28,m=14,W=26*c+2*m,A="ABCDEFGHIJKLMNOPQRSTUVWXYZ",sh=ch=>A[(A.indexOf(ch)+k)%26],y0=m+24;
+let b=`<text x="${m}" y="${m+14}" font-size="16" font-weight="700">Tabel sandi (geser ${k})</text>`;
+for(let i=0;i<26;i++){const X=m+i*c;b+=`<rect x="${X}" y="${y0}" width="${c}" height="${c}" fill="#fff" stroke="#000" stroke-width="2"/><rect x="${X}" y="${y0+c}" width="${c}" height="${c}" fill="#eef4ff" stroke="#000" stroke-width="2"/><text x="${X+c/2}" y="${y0+c/2+7}" font-size="18" font-weight="700" text-anchor="middle">${A[i]}</text><text x="${X+c/2}" y="${y0+c*1.5+7}" font-size="18" font-weight="700" text-anchor="middle">${sh(A[i])}</text>`}
+b+=`<text x="${m}" y="${y0+2*c+20}" font-size="13">Baris atas: huruf asli. Baris bawah: huruf sandi.</text>`;
+let Y=y0+2*c+56;L.forEach((s,i)=>{const e=[...s].map(ch=>ch==" "?" ":sh(ch)).join(""),p=s.replace(/ /g," ");b+=`<text x="${m}" y="${Y}" font-size="16" font-weight="700">${i+1}.</text><text x="${m+30}" y="${Y}" font-size="22" font-family="monospace" font-weight="700" letter-spacing="3">${e}</text><text x="${m+30}" y="${Y+32}" font-size="15">Jawaban: ........................................</text><text class="kj" x="${m+112}" y="${Y+29}" font-size="20" font-family="monospace" font-weight="700" letter-spacing="3" fill="#d93a3a">${p}</text>`;Y+=72});
+return wrapSvg(W,Y,b)}
+
+const DF={w:"FOTOSINTESIS\nEKOSISTEM\nGRAVITASI\nPROKLAMASI\nDEMOKRASI\nALGORITMA",c:"FOTOSINTESIS = Proses tumbuhan membuat makanan dengan bantuan cahaya\nEKOSISTEM = Hubungan timbal balik makhluk hidup dengan lingkungannya\nGRAVITASI = Gaya tarik yang menarik benda ke pusat bumi\nALGORITMA = Urutan langkah untuk menyelesaikan masalah\nDEMOKRASI = Pemerintahan dari, oleh, dan untuk rakyat\nPROKLAMASI = Pernyataan kemerdekaan suatu bangsa",s:"SELAMAT BELAJAR\nINDONESIA MERDEKA\nKEAMANAN DATA PRIBADI"};let lastDf="";
+function gkMode(){const m=$("#gk").value;$("#gkm").style.display=m=="m"?"":"none";$("#gkgl").style.display=m=="s"?"":"none";$("#gkwl").style.display=m=="m"?"none":"";$("#gkwt").textContent=m=="s"?"Pesan yang disandikan (satu per baris, huruf A-Z)":m=="w"?"Daftar kata (satu per baris)":"Daftar kata (satu per baris; format KATA = petunjuk)";if(m!="m"&&(!$("#gkw").value||$("#gkw").value==lastDf))$("#gkw").value=lastDf=DF[m]}
+const kj=s=>$("#gkk").checked?s.replace(".kj{display:none}",".kj{display:inline}"):s;
+$("#gk").onchange=gkMode;$("#gkk").onchange=()=>$("#gko").classList.toggle("k",$("#gkk").checked);
+$("#gkb").onclick=()=>{const m=$("#gk").value;GM="";if(m=="m")GK=maze(+$("#gks").value);else if(m=="s"){const L=$("#gkw").value.split("\n").map(x=>x.toUpperCase().replace(/[^A-Z ]/g,"").trim()).filter(Boolean).slice(0,8);GK=L.length?cs(L,+$("#gkg").value):"";if(!GK)GM="Isi pesan dulu."}else{const L=$("#gkw").value.split("\n").map(x=>x.trim()).filter(Boolean).map(x=>{const[w,c]=x.split("=");return[w.replace(/[^A-Za-z]/g,"").toUpperCase(),(c||"").trim()]}).filter(x=>x[0]);GK=L.length?(m=="w"?ws(L):cw(L)):"";if(!GK)GM="Isi daftar kata dulu."}$("#gko").innerHTML=GK;$("#gko").classList.toggle("k",$("#gkk").checked);$("#gkh").textContent=GM};
+$("#gkd").onclick=()=>{if(!GK)return;const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([kj(GK)],{type:"image/svg+xml"}));a.download="lkpd-"+$("#gk").value+".svg";a.click()};
+$("#gkp").onclick=()=>{if(!GK)return;const w=window.open("","_blank");if(!w){$("#st").textContent="Pop-up diblokir browser";return}w.document.write("<title>Cetak</title><body style='margin:0'>"+kj(GK));w.document.close();w.print()};
+
+let PG=[];const RT={},VAR=["VARIASI 1: ulangi lembar ini dengan komposisi berbeda: ganti semua gambar dan objek, tata letak lebih sederhana, elemen lebih besar dan jarak antar elemen lebih lega.","VARIASI 2: perbaiki kesalahan umum: pastikan jumlah objek, nomor, dan huruf tepat sesuai instruksi; tidak ada tulisan selain daftar teks; semua kotak jawaban kosong dan cukup besar.","VARIASI 3: gunakan sudut pandang dan objek berbeda, kurangi jumlah elemen sekitar 30%, latar putih bersih, satu gaya garis saja."];
+function build(){
+const po=val("gy")=="p",bl=po?[]:$$(".bl:checked").map(x=>x.value.split(" (")[0]);
+const I=$("#usia").selectedIndex,a=AGE[I],A=I?3:2,gv=GV.find(g=>g[0]==$("#gv").value)||GV[0],mpv=$("#mp").value,ENG=mpv=="Bahasa Inggris",MP=mpv?` Mata pelajaran: ${mpv} (Kurikulum Merdeka, Fase D); isi akademik harus sesuai capaian pembelajaran kelas ini.`:"";
+const T=own()=="__own"?($("#tema").value.trim()||"[isi tema]"):(own()||"[pilih tema]");
+if(document.activeElement.id=="akx"&&$("#akx").value.trim())$("#akl").checked=true;
+const ak=$$(".ak:checked").map(x=>AK.indexOf(x.value));if($("#akl").checked)ak.push(OTH);
+const br=val("br")=="y"?($("#brt").value.trim()||"[isi teks branding]"):"";
+const bd=val("bd")=="y",jml=Math.max(1,+$("#jml").value||1),brn=br,kunci=bd&&$("#kunci").checked;
+const iv=$("#idn").value;
+const idTx=iv=="Tanpa kolom"?[]:["Nama : ........"].concat(iv.includes("Kelas")?["Kelas : ........"]:[],iv.includes("Tanggal")?["Tanggal : ........"]:[]);
+const idt=idTx.length?`Kolom identitas di kiri atas: kotak rapi berbingkai biru, berisi teks ${idTx.map(s=>`"${s}"`).join(" dan ")}.`:"Tanpa kolom identitas.";
+const gaya=po?"Hitam-putih line art, garis tebal, tanpa warna isi, latar putih bersih, hemat tinta.":"Border tipis berwarna rapi di tepi halaman dengan ornamen ilustrasi sesuai tema (tidak ramai), ilustrasi full color; area aktivitas tetap putih bersih agar mudah ditulis dan terbaca.";
+const P={A4:["A4",21,29.7],F4:["F4",21.5,33],Letter:["Letter",21.6,27.9],Square:["Square",21,21]},pk=P[$("#kz").value]||P.A4,sq=pk[0]=="Square",ls=$("#or").value=="l"&&!sq,[pw,ph]=ls?[pk[2],pk[1]]:[pk[1],pk[2]],f1=n=>n.toFixed(1).replace(".",","),PZ=`${pk[0]} ${sq?"persegi":ls?"landscape (horizontal)":"portrait (vertikal)"} (${f1(pw)} × ${f1(ph)} cm, rasio lebar:tinggi ${(pw/ph).toFixed(2)}:1)`;
+{const sc=84/Math.max(pw,ph),b=$("#pvb");b.style.width=pw*sc+"px";b.style.height=ph*sc+"px";$("#pvt").textContent=sq?"Square · Persegi":`${pk[0]} · ${ls?"Lanskap (horizontal)":"Potret (vertikal)"}`;$("#pvd").textContent=`${f1(pw)} × ${f1(ph)} cm · rasio ${(pw/ph).toFixed(2)}:1`}
+const foot=br?`Footer: ${po?"tulisan kecil":"label kecil bergaya banner"} di bagian bawah halaman bertuliskan "${br}".`:"";
+const wrap=(body,tx)=>`Buat SATU gambar LKPD (Lembar Kerja Peserta Didik) untuk siswa SMP, halaman kertas ${PZ}, siap cetak, margin aman 1 cm. Sesuaikan tata letak dengan bentuk dan orientasi halaman.
+Tema: ${T}. Kelas/usia: ${a.l}; kemampuan: ${a.d}.${MP}
+Gaya ilustrasi: ${gv[1]}. ${gaya}
+${idt}
+${body}
+${foot}
+Teks yang boleh muncul di gambar (${ENG?"soal dan kosakata Bahasa Inggris, petunjuk dwibahasa (Inggris dan Indonesia baku)":"Bahasa Indonesia baku"}, ejaan persis seperti tertulis, huruf besar dan mudah dibaca, ${FR?"teks soal dan bacaan boleh ditulis sesuai instruksi halaman dengan fakta akurat, tanpa tulisan lain di luar itu":"jangan menambah tulisan lain"}): ${tx.map(s=>`"${s}"`).join(" ; ")}`.replace(/\n\n/g,"\n");
+const pages=[];
+const add=(title,body,tx)=>pages.push({title,text:wrap(body,[...tx,...idTx,...(br?[br]:[])])+(RT[title]?"\n"+VAR[(RT[title]-1)%VAR.length]:"")});
+const lt=T.replace(/[^A-Za-z]/g,"").toUpperCase()||"A";
+const list=ak.length?(bd?Array.from({length:jml},(_,i)=>[ak[i%ak.length],Math.floor(i/ak.length)]):ak.map(i=>[i,0])):[];
+if(bd){const ben=["Memahami "+T,"Berpikir Kritis","Menambah Wawasan","Menumbuhkan Kreativitas"],tt="LKPD "+T,bj="Untuk "+a.u;
+add("Sampul",`HALAMAN SAMPUL: judul "${tt}" pada banner modern; lencana usia "${bj}"; ilustrasi tokoh atau tema ${T} besar di tengah; kolom nama; 4 ikon manfaat berjajar di bawah dengan label ${ben.map(s=>`"${s}"`).join(", ")}; ${brn?`logo brand di kanan atas bertuliskan "${brn}"`:"tanpa logo brand"}.`,[tt,bj,...ben,...(brn?[brn]:[])])}
+list.forEach(([i,v])=>{const c={T,A,a,I,po,bl,v,L:lt[v%lt.length]},r=ACT[i](c);FR=r.fr?1:0;
+add(AK[i].split(" (")[0]+(v?` (variasi ${v+1})`:""),`HALAMAN: ${r.t}. Tata letak: ${r.d}${v?" Gunakan gambar, susunan, dan huruf atau angka yang berbeda dari halaman sebelumnya.":""}`,[r.t,...r.x])});
+FR=0;if(kunci&&list.length)add("Kunci Jawaban",`HALAMAN KUNCI JAWABAN untuk guru dan orang tua: judul "Kunci Jawaban", subjudul "Untuk Guru dan Orang Tua"; kisi miniatur ${list.length} halaman isi bernomor, jawaban ditandai ${po?"garis tebal":"warna merah"}: ${list.map(([i],n)=>`Halaman ${n+1} (${AK[i].split(" (")[0]})`).join("; ")}. Halaman tanpa jawaban pasti (esai, sketsa, refleksi) cukup diberi tulisan "bebas".`,["Kunci Jawaban","Untuk Guru dan Orang Tua",...list.map((_,n)=>"Halaman "+(n+1)),"bebas"]);
+PG=pages;
+$("#cnt").textContent=pages.length?`${pages.length} prompt: 1 prompt = 1 halaman. Salin satu per satu.`:"Pilih minimal satu jenis aktivitas.";
+{const h=ak.filter(i=>TB[i].h).map(i=>TB[i].n),m=ak.some(i=>TB[i].m);$("#gkn").textContent=(h.length?"⚠️ "+h.join(", ")+": sulit dibuat benar oleh AI gambar. Teka-teki silang, cari kata, sandi Caesar, dan labirin bisa memakai Generator Kode di bawah. ":"")+(m?"Periksa angka, hitungan, dan jawaban hasil AI sebelum dicetak.":"")}
+$("#cards").innerHTML=pages.map((p,i)=>`<div class="pg"><h3>Halaman ${i+1}: ${esc(p.title)}</h3><textarea readonly rows="8" aria-label="Prompt halaman ${i+1}">${esc(p.text)}</textarea><button data-i="${i}">Salin halaman ${i+1}</button><button class="alt" data-r="${i}">Prompt ini gagal, coba lagi</button></div>`).join("")}
+let CN=0;try{CN=+localStorage.getItem("wg_cnt")||0}catch(e){}
+const shw=()=>{$("#cn").textContent=CN.toLocaleString("id-ID")},bump=n=>{CN+=n;try{localStorage.setItem("wg_cnt",CN)}catch(e){}shw()};
+const legacyCopy=t=>{const a=document.createElement("textarea");a.value=t;a.setAttribute("readonly","");a.style.cssText="position:fixed;top:0;left:0;width:1px;height:1px;opacity:0";document.body.appendChild(a);a.focus();a.select();a.setSelectionRange(0,t.length);let ok=false;try{ok=document.execCommand("copy")}catch(e){}a.remove();return ok};
+const showCp=t=>{$("#cpt").value=t;$("#cpm").hidden=false;$("#cpt").focus();$("#cpt").select()};
+$("#cpx").onclick=()=>{$("#cpm").hidden=true};$("#cpm").onclick=e=>{if(e.target.id=="cpm")$("#cpm").hidden=true};
+const cpy=async(t,n,btn)=>{let ok=false;try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(t);ok=true}}catch(e){}if(!ok)ok=legacyCopy(t);
+if(ok){bump(n);$("#st").textContent="Tersalin!";if(btn){const o=btn.dataset.o||btn.textContent;btn.dataset.o=o;btn.textContent="Tersalin ✓";setTimeout(()=>btn.textContent=o,1500)}}else{showCp(t);$("#st").textContent="Salin manual: teks sudah terpilih"}setTimeout(()=>$("#st").textContent="",2500)};
+const allTxt=()=>PG.map((p,i)=>`===== HALAMAN ${i+1}: ${p.title} =====\n${p.text}`).join("\n\n");
+$("#cards").onclick=e=>{const b=e.target.closest("button[data-i]");if(b)cpy(PG[+b.dataset.i].text,1,b);const r=e.target.closest("button[data-r]");if(r){const t=PG[+r.dataset.r].title;RT[t]=(RT[t]||0)+1;build();$("#st").textContent="Variasi baru untuk halaman "+(+r.dataset.r+1)}};
+$("#cp").onclick=()=>cpy(allTxt(),PG.length,$("#cp"));
+$("#dl").onclick=()=>{const a=document.createElement("a");a.href="data:text/plain;charset=utf-8,"+encodeURIComponent(allTxt());a.download="prompt-lkpd.txt";a.click();bump(PG.length)};
+document.addEventListener("input",e=>{if(e.target.id=="usia"){fillMp();fillGy();renderAkt();fillTm()}if(e.target.id=="mp"){fillTp();fillGy()}if(e.target.id=="prq")preList();$("#tb").classList.toggle("on",own()=="__own");$("#blk").classList.toggle("on",val("gy")=="b");$("#brb").classList.toggle("on",val("br")=="y");$("#bdb").classList.toggle("on",val("bd")=="y");build()});
+$("#usia").innerHTML=AGE.map((a,i)=>`<option${i==0?" selected":""}>${a.l}</option>`).join("");fillMp();fillGy();renderAkt();fillTm();pre();gkMode();build();shw();
+</script>
+<div class="yt" id="yt" data-state="sticker">
+<button type="button" class="yt-sticker" id="ytS" aria-label="Buka video tutorial" title="Video tutorial"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="2" y="6" width="30" height="22" rx="7" fill="#ff2d2d"/><path d="M14 11.5v11l9-5.5z" fill="#fff"/></svg></button>
+<div class="yt-panel" id="ytP" role="dialog" aria-label="Video tutorial" hidden>
+<div class="yt-bar"><span class="yt-t">Video Tutorial</span>
+<button type="button" class="yt-b" id="ytM" aria-label="Perkecil" title="Perkecil"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 7h8"/></svg></button>
+<button type="button" class="yt-b" id="ytX" aria-label="Perbesar" title="Perbesar"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="2.5" y="2.5" width="9" height="9" rx="1"/></svg></button>
+<button type="button" class="yt-b" id="ytC" aria-label="Tutup" title="Tutup"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 3l8 8M11 3l-8 8"/></svg></button></div>
+<div class="yt-body" id="ytB"></div>
+</div></div>
+<script>
+(()=>{const ID="KZ8uK8YmZDI",g=s=>document.getElementById(s),root=g("yt"),S=g("ytS"),P=g("ytP"),B=g("ytB"),M=g("ytM"),X=g("ytX"),C=g("ytC"),web=/^https?:$/.test(location.protocol);
+function set(st){root.dataset.state=st;S.hidden=st!="sticker";P.hidden=st=="sticker";P.classList.toggle("mini",st=="mini");P.classList.toggle("max",st=="max");const mi=st=="mini",mx=st=="max";M.title=M.ariaLabel=mi?"Buka kembali":"Perkecil";X.title=X.ariaLabel=mx?"Kecilkan":"Perbesar"}
+function load(){if(B.firstChild)return;if(!web){B.classList.add("msg");const p=document.createElement("p");p.className="yt-msg";p.textContent="Video tutorial hanya dapat diputar saat halaman dibuka lewat alamat web (misalnya GitHub Pages), bukan dari pratinjau atau file lokal.";B.appendChild(p);return}
+const f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+ID+"?autoplay=1&rel=0&playsinline=1";f.title="Video tutorial Generator Prompt LKPD SMP";f.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";f.allowFullscreen=true;f.referrerPolicy="strict-origin-when-cross-origin";B.appendChild(f)}
+S.onclick=()=>{load();set("open")};
+M.onclick=()=>set(root.dataset.state=="mini"?"open":"mini");
+X.onclick=()=>set(root.dataset.state=="max"?"open":"max");
+C.onclick=()=>{B.textContent="";B.classList.remove("msg");set("sticker")};
+document.addEventListener("keydown",e=>{if(e.key=="Escape"&&root.dataset.state!="sticker")C.onclick()});
+})();
+</script>
+</body>
+</html>
