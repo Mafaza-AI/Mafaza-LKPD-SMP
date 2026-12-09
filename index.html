@@ -814,7 +814,7 @@ gkVis();
 <div class="yt-body" id="ytB"></div>
 </div></div>
 <script>
-(()=>{const ID="KZ8uK8YmZDI",g=s=>document.getElementById(s),root=g("yt"),S=g("ytS"),P=g("ytP"),B=g("ytB"),M=g("ytM"),X=g("ytX"),C=g("ytC"),web=/^https?:$/.test(location.protocol);
+(()=>{const ID="v7Y0dK1-CYg",g=s=>document.getElementById(s),root=g("yt"),S=g("ytS"),P=g("ytP"),B=g("ytB"),M=g("ytM"),X=g("ytX"),C=g("ytC"),web=/^https?:$/.test(location.protocol);
 function set(st){root.dataset.state=st;S.hidden=st!="sticker";P.hidden=st=="sticker";P.classList.toggle("mini",st=="mini");P.classList.toggle("max",st=="max");const mi=st=="mini",mx=st=="max";M.title=M.ariaLabel=mi?"Buka kembali":"Perkecil";X.title=X.ariaLabel=mx?"Kecilkan":"Perbesar"}
 function load(){if(B.firstChild)return;if(!web){B.classList.add("msg");const p=document.createElement("p");p.className="yt-msg";p.textContent="Video tutorial hanya dapat diputar saat halaman dibuka lewat alamat web (misalnya GitHub Pages), bukan dari pratinjau atau file lokal.";B.appendChild(p);return}
 const f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+ID+"?autoplay=1&rel=0&playsinline=1";f.title="Video tutorial Generator Prompt LKPD SMP";f.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";f.allowFullscreen=true;f.referrerPolicy="strict-origin-when-cross-origin";B.appendChild(f)}
